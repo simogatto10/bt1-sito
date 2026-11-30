@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /cockpit/
+Sitemap: https://bt1.it/sitemap.xml
