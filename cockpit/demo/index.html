@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Demo — B31 Virtual Cockpit</title><link rel="icon" href="/favicon.png"><style>
+:root{--bg:#f7f6f1;--ink:#0e2738;--mu:#55606b;--ln:#dcdad2;--ac:#771534;--card:#fff;--soft:#eeece4;--pk:#e7a3b8;--a:#2f6f8f;--b:#7a8f3a;--c:#a8642a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ac)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.demo-bar{background:var(--ac);color:#fff;text-align:center;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;font-weight:600}
+header{position:sticky;top:0;z-index:20;background:rgba(247,246,241,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.hd img{height:40px;width:auto}
+.hd .t{font-family:Georgia,serif;font-size:20px}.hd .t em{color:var(--ac)}
+.hd .back{margin-left:auto;font-size:13px;color:var(--mu);text-decoration:none}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0}
+.seg{display:flex;background:var(--soft);border-radius:999px;padding:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;font:inherit;font-size:13.5px;padding:7px 14px;border-radius:999px;cursor:pointer;color:var(--ink);display:flex;align-items:center;gap:6px}
+.seg button.on{background:var(--ink);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--ln);overflow-x:auto}
+.tabs button{border:0;background:none;font:inherit;font-weight:600;font-size:14px;padding:10px 14px;cursor:pointer;color:var(--mu);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button.on{color:var(--ink);border-color:var(--ac)}
+main{padding:22px 0 60px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.kpi b{display:block;font-family:Georgia,serif;font-size:30px;font-weight:400}.kpi span{font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.08em}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:18px;overflow:auto}
+.card h3{margin:0 0 12px;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu);border-bottom:1px solid var(--ln);padding:7px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--soft);padding:8px;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tag{font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap;color:#fff}
+.st{font-size:11.5px;border-radius:999px;padding:2px 9px;background:var(--soft);white-space:nowrap}
+.st.cl{background:#dfeedd;color:#24512a}.st.pr{background:#fbeccd;color:#6b4a07}.st.late{background:#f6d5dd;color:var(--ac)}
+.src{font-size:12.5px;color:var(--mu);margin-top:10px}
+.mand{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mand .card{border-top:4px solid}
+.mand p{margin:4px 0;color:var(--mu);font-size:13.5px}
+.empty{color:var(--mu);font-style:italic}
+footer{border-top:1px solid var(--ln);padding:22px 0;color:var(--mu);font-size:12.5px}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.mand{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class="demo-bar">Versione dimostrativa · aziende, clienti e dati interamente di fantasia</div>
+<header><div class="wrap hd"><a href="/cockpit/"><img src="/logo-b31.png" alt="B31" width="900" height="329"></a><span class="t">Virtual Cockpit <em>Demo</em></span><a class="back" href="/cockpit/">← Area riservata</a></div></header>
+<div class="wrap">
+<div class="bar"><div class="seg" id="seg"></div></div>
+<div class="tabs" id="tabs"></div>
+<main id="main"></main>
+</div>
+<footer><div class="wrap">© 2026 B31 Industrial Sales &amp; Consulting · Demo con dati fittizi: ogni riferimento a aziende o persone reali è casuale.</div></footer>
+<script>
+// ===== Aziende mandanti di fantasia =====
+const M={
+ NL:{nome:"Nordlava Industrie",col:"var(--a)",settore:"Spazzatrici e lavasciuga industriali",sede:"Bergamo (fittizia)",foglio:"Foglio Nordlava · Clienti & Offerte"},
+ ID:{nome:"Idrovent Srl",col:"var(--b)",settore:"Macchine aspiranti e autospurgo",sede:"Reggio Emilia (fittizia)",foglio:"Foglio Idrovent · Rete LATAM"},
+ VT:{nome:"Valtek Ambiente",col:"var(--c)",settore:"Compattatori e attrezzature ecologiche",sede:"Treviso (fittizia)",foglio:"Foglio Valtek · Prospect"}
+};
+// ===== Fogli fittizi =====
+const CLIENTI=[
+ {n:"Ecoservizi Lariani",p:"Italia",z:"Lombardia",m:["NL","VT"],s:"Cliente",ref:"G. Ferraresi",next:"2026-12-09",az:"Visita demo lavasciuga"},
+ {n:"Comune di Valfonda",p:"Italia",z:"Veneto",m:["NL"],s:"Potenziale",ref:"Ufficio tecnico",next:"2026-12-05",az:"Sollecito gara spazzatrice"},
+ {n:"Ambiente Pianura Spa",p:"Italia",z:"Emilia-Romagna",m:["ID","VT"],s:"Cliente",ref:"L. Montanari",next:"2026-12-12",az:"Rinnovo flotta autospurgo"},
+ {n:"Rivaclean Servizi",p:"Italia",z:"Toscana",m:["NL"],s:"Potenziale",ref:"S. Bertoli",next:"2026-11-28",az:"Richiamare per offerta"},
+ {n:"Recicla Andina SA",p:"Perù",z:"Lima",m:["ID","VT"],s:"Potenziale",ref:"M. Quispe",next:"2026-12-15",az:"Teams presentazione gamma"},
+ {n:"Limpiezas del Pacífico",p:"Cile",z:"Valparaíso",m:["NL","ID"],s:"Cliente",ref:"C. Fuentes",next:"2026-12-10",az:"Assistenza post-vendita"},
+ {n:"Grupo Verdemar",p:"Messico",z:"Jalisco",m:["ID"],s:"Potenziale",ref:"R. Salinas",next:"2026-11-30",az:"Inviare scheda tecnica"},
+ {n:"Servicios Urbanos Quetzal",p:"Guatemala",z:"Guatemala City",m:["NL","ID","VT"],s:"Cliente",ref:"A. Morales",next:"2026-12-18",az:"Visita in loco (viaggio gennaio)"},
+ {n:"Ecotrans Bogotá",p:"Colombia",z:"Cundinamarca",m:["VT"],s:"Potenziale",ref:"D. Herrera",next:"2026-12-20",az:"Primo contatto via dealer"},
+ {n:"Higiene Total Rioplatense",p:"Argentina",z:"Buenos Aires",m:["NL"],s:"Potenziale",ref:"F. Gallo",next:"2026-12-16",az:"Verifica interesse noleggio"}
+];
+const OFFERTE=[
+ {c:"Comune di Valfonda",m:"NL",o:"Spazzatrice aspirante 4 m³",v:148000,d:"2026-11-10",st:"Da sollecitare"},
+ {c:"Ambiente Pianura Spa",m:"ID",o:"2 autospurgo combinati",v:415000,d:"2026-11-18",st:"In trattativa"},
+ {c:"Ecoservizi Lariani",m:"VT",o:"Compattatore scarrabile 20 m³",v:62000,d:"2026-11-22",st:"Ordine atteso"},
+ {c:"Recicla Andina SA",m:"VT",o:"Linea compattazione RSU",v:230000,d:"2026-11-25",st:"In trattativa"},
+ {c:"Limpiezas del Pacífico",m:"NL",o:"Lavasciuga uomo a bordo ×3",v:96000,d:"2026-11-05",st:"Da sollecitare"},
+ {c:"Grupo Verdemar",m:"ID",o:"Aspiratore industriale su camion",v:188000,d:"2026-11-27",st:"Inviata"},
+ {c:"Servicios Urbanos Quetzal",m:"NL",o:"Spazzatrice compatta 2 m³",v:121000,d:"2026-11-14",st:"Ordine atteso"}
+];
+const AGENDA=[
+ {d:"2026-12-04",h:"10:00",c:"Comune di Valfonda",m:"NL",t:"Telefonata",note:"Esito commissione di gara"},
+ {d:"2026-12-09",h:"09:30",c:"Ecoservizi Lariani",m:"NL",t:"Visita",note:"Demo lavasciuga in deposito"},
+ {d:"2026-12-10",h:"16:00",c:"Limpiezas del Pacífico",m:"ID",t:"Teams",note:"Ricambi e manutenzione"},
+ {d:"2026-12-12",h:"11:00",c:"Ambiente Pianura Spa",m:"ID",t:"Visita",note:"Prova su strada autospurgo"},
+ {d:"2026-12-15",h:"17:00",c:"Recicla Andina SA",m:"VT",t:"Teams",note:"Presentazione gamma compattatori"},
+ {d:"2026-12-18",h:"15:00",c:"Servicios Urbanos Quetzal",m:"VT",t:"Teams",note:"Preparazione visita di gennaio"}
+];
+const DEALER=[
+ {n:"Maquinaria Austral",p:"Cile",m:["NL","ID"],tipo:"Dealer",ref:"P. Rojas"},
+ {n:"Equipos Inca Service",p:"Perù",m:["ID"],tipo:"Dealer + Service",ref:"J. Mamani"},
+ {n:"TecnoAmbiental MX",p:"Messico",m:["ID","VT"],tipo:"Filiale",ref:"E. Cárdenas"},
+ {n:"Distribuidora Maya",p:"Guatemala",m:["NL","VT"],tipo:"Dealer",ref:"L. Ixcot"},
+ {n:"Andes Limpieza SAS",p:"Colombia",m:["NL"],tipo:"Dealer",ref:"V. Ospina"},
+ {n:"Pampa Equipamientos",p:"Argentina",m:["VT"],tipo:"Dealer",ref:"N. Ferreyra"}
+];
+const OGGI="2026-12-03";
+let F="ALL",T="oggi";
+const has=r=>F==="ALL"||(Array.isArray(r.m)?r.m.includes(F):r.m===F);
+const tag=k=>`<span class="tag" style="background:${M[k].col}">${M[k].nome}</span>`;
+const tags=a=>(Array.isArray(a)?a:[a]).map(tag).join(" ");
+const eur=v=>v.toLocaleString("it-IT",{style:"currency",currency:"EUR",maximumFractionDigits:0});
+const dt=s=>{const[y,m,d]=s.split("-");return d+"/"+m};
+const stc=s=>s==="Cliente"?"cl":"pr";
+const table=(h,rows)=>rows.length?`<table><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`:`<p class="empty">Nessun dato per questa mandante.</p>`;
+const src=k=>`<p class="src">Fonte: ${F==="ALL"?"fogli demo di tutte le mandanti":M[F].foglio}</p>`;
+
+function seg(){
+ const b=[["ALL","Tutte",null],...Object.entries(M).map(([k,v])=>[k,v.nome,v.col])];
+ document.getElementById("seg").innerHTML=b.map(([k,l,c])=>`<button class="${F===k?"on":""}" data-f="${k}">${c?`<span class="dot" style="background:${c}"></span>`:""}${l}</button>`).join("");
+}
+function tabs(){
+ const t=[["oggi","Oggi"],["clienti","Clienti"],["offerte","Offerte"],["agenda","Agenda"],["rete","Rete dealer"],["mandanti","Mandanti"]];
+ document.getElementById("tabs").innerHTML=t.map(([k,l])=>`<button class="${T===k?"on":""}" data-t="${k}">${l}</button>`).join("");
+}
+function render(){
+ seg();tabs();
+ const C=CLIENTI.filter(has),O=OFFERTE.filter(has),A=AGENDA.filter(has),D=DEALER.filter(has);
+ const rowsC=C.map(r=>`<tr><td><b>${r.n}</b><br><small>${r.ref}</small></td><td>${r.p}<br><small>${r.z}</small></td><td>${tags(r.m)}</td><td><span class="st ${stc(r.s)}">${r.s}</span></td><td>${r.next<OGGI?`<span class="st late">${dt(r.next)}</span>`:dt(r.next)}</td><td>${r.az}</td></tr>`);
+ const rowsO=O.map(r=>`<tr><td><b>${r.c}</b></td><td>${tag(r.m)}</td><td>${r.o}</td><td style="text-align:right">${eur(r.v)}</td><td>${dt(r.d)}</td><td><span class="st ${r.st==="Da sollecitare"?"late":r.st==="Ordine atteso"?"cl":""}">${r.st}</span></td></tr>`);
+ const rowsA=A.map(r=>`<tr><td>${dt(r.d)} ${r.h}</td><td><b>${r.c}</b></td><td>${tag(r.m)}</td><td>${r.t}</td><td>${r.note}</td></tr>`);
+ const rowsD=D.map(r=>`<tr><td><b>${r.n}</b></td><td>${r.p}</td><td>${r.tipo}</td><td>${tags(r.m)}</td><td>${r.ref}</td></tr>`);
+ let h="";
+ if(T==="oggi"){
+  const pipe=O.reduce((s,r)=>s+r.v,0),late=C.filter(r=>r.next<OGGI).length;
+  h=`<div class="kpis"><div class="kpi"><b>${C.length}</b><span>Dossier attivi</span></div><div class="kpi"><b>${O.length}</b><span>Offerte aperte</span></div><div class="kpi"><b>${eur(pipe)}</b><span>Pipeline</span></div><div class="kpi"><b>${late}</b><span>Azioni scadute</span></div></div>
+  <div class="grid2"><div class="card"><h3>Ordini in arrivo</h3>${table(["Cliente","Mandante","Offerta","Valore"],O.filter(r=>r.st==="Ordine atteso").map(r=>`<tr><td><b>${r.c}</b></td><td>${tag(r.m)}</td><td>${r.o}</td><td style="text-align:right">${eur(r.v)}</td></tr>`))}</div>
+  <div class="card"><h3>Offerte da sollecitare</h3>${table(["Cliente","Mandante","Inviata","Valore"],O.filter(r=>r.st==="Da sollecitare").map(r=>`<tr><td><b>${r.c}</b></td><td>${tag(r.m)}</td><td>${dt(r.d)}</td><td style="text-align:right">${eur(r.v)}</td></tr>`))}</div></div>
+  <div class="card" style="margin-top:18px"><h3>Prossimi appuntamenti</h3>${table(["Quando","Cliente","Mandante","Tipo","Nota"],rowsA.slice(0,4))}${src()}</div>`;
+ }
+ if(T==="clienti")h=`<div class="card"><h3>Clienti e potenziali</h3>${table(["Cliente","Paese","Mandanti","Stato","Prossima azione","Cosa fare"],rowsC)}${src()}</div>`;
+ if(T==="offerte")h=`<div class="card"><h3>Offerte</h3>${table(["Cliente","Mandante","Oggetto","Valore","Data","Stato"],rowsO)}${src()}</div>`;
+ if(T==="agenda")h=`<div class="card"><h3>Agenda commerciale</h3>${table(["Quando","Cliente","Mandante","Tipo","Nota"],rowsA)}${src()}</div>`;
+ if(T==="rete")h=`<div class="card"><h3>Rete dealer e filiali per Paese</h3>${table(["Organizzazione","Paese","Tipo","Mandanti","Referente"],rowsD)}${src()}</div>`;
+ if(T==="mandanti")h=`<div class="mand">${Object.entries(M).filter(([k])=>F==="ALL"||F===k).map(([k,v])=>`<div class="card" style="border-top-color:${v.col}"><h3>${v.nome}</h3><p>${v.settore}</p><p>Sede: ${v.sede}</p><p>Clienti: <b>${CLIENTI.filter(r=>r.m.includes(k)).length}</b> · Offerte: <b>${OFFERTE.filter(r=>r.m===k).length}</b> · Dealer: <b>${DEALER.filter(r=>r.m.includes(k)).length}</b></p><p class="src">Collegata a: ${v.foglio}</p></div>`).join("")}</div>`;
+ document.getElementById("main").innerHTML=h;
+}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.f){F=b.dataset.f;render()}if(b.dataset.t){T=b.dataset.t;render()}});
+render();
+</script>
+</body></html>
