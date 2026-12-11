@@ -1,5 +1,5 @@
 /* B31 topbar: ora, fusi orari, meteo e titoli delle notizie.
-   Si aggiunge a qualsiasi pagina con: <script src="/assets/b31-topbar.js" defer></script> */
+   Si aggiunge a qualsiasi pagina con un tag script che punta a /assets/b31-topbar.js */
 (function () {
   if (document.getElementById("b31tb")) return;
 
