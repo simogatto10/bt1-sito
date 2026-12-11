@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:33:19Z",
+ "updated": "2026-12-11T12:34:22Z",
  "items": [
   {
    "s": "NYT",
@@ -14,6 +14,18 @@
    "d": 1796992289
   },
   {
+   "s": "ANSA",
+   "t": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
+   "d": 1796930340
+  },
+  {
+   "s": "Guardian",
+   "t": "Eritrea condemns UK’s visa ban over migrant returns",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+   "d": 1796989698
+  },
+  {
    "s": "NYT",
    "t": "What to Know About the U.S. Blockade of Cuba",
    "u": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
@@ -24,6 +36,18 @@
    "t": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
    "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "d": 1796989239
+  },
+  {
+   "s": "ANSA",
+   "t": "Scoperto il segreto delle rughe, non solo quelle legate all'età VIDEO",
+   "u": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/11/scoperto-il-segreto-delle-rughe-non-solo-quelle-legate-alleta-_0958a1e9-523d-43b2-86c1-55954d19256c.html",
+   "d": 1796975045
+  },
+  {
+   "s": "Guardian",
+   "t": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "d": 1796924571
   },
   {
    "s": "NYT",
@@ -38,6 +62,18 @@
    "d": 1796976162
   },
   {
+   "s": "ANSA",
+   "t": "Colesterolo, metà dei pazienti ad alto rischio non lo controlla e non lo cura",
+   "u": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/10/colesterolo-meta-dei-pazienti-ad-alto-rischio-non-lo-controlla-e-non-lo-cura_1f42a716-5fb7-4ffa-956e-d0456a769750.html",
+   "d": 1796907099
+  },
+  {
+   "s": "Guardian",
+   "t": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+   "u": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+   "d": 1796904027
+  },
+  {
    "s": "NYT",
    "t": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
    "u": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
@@ -48,6 +84,18 @@
    "t": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
    "u": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
    "d": 1796962658
+  },
+  {
+   "s": "ANSA",
+   "t": "L'intelligenza artificiale pure a Natale, ecco come l'algoritmo condiziona i regali",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/09/lintelligenza-artificiale-pure-a-natale-ecco-come-lalgoritmo-condiziona-i-regali_2bf818e4-351f-497a-bc69-1e7f5a612534.html",
+   "d": 1796928505
+  },
+  {
+   "s": "Guardian",
+   "t": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "u": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "d": 1796882420
   },
   {
    "s": "NYT",
@@ -62,6 +110,18 @@
    "d": 1796992345
   },
   {
+   "s": "ANSA",
+   "t": "Ferzan Ozpetek, il mio melò tra amore, amicizia e memoria",
+   "u": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/10/ansa-ferzan-ozpetek-il-mio-melo-tra-amore-amicizia-e-memoria_bc309d3e-84ed-48f1-86a3-db4a1b6aab13.html",
+   "d": 1796982313
+  },
+  {
+   "s": "Guardian",
+   "t": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "u": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "d": 1796882420
+  },
+  {
    "s": "NYT",
    "t": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
    "u": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
@@ -72,6 +132,18 @@
    "t": "India-Bangladesh water treaty set to expire with no deal in sight",
    "u": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
    "d": 1796949724
+  },
+  {
+   "s": "ANSA",
+   "t": "Villa Adriana 'inedita' di Aurigemma, in mostra la rinascita negli anni '50",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/villa-adriana-inedita-di-aurigemma-in-mostra-la-rinascita-negli-anni-50_b6c359d4-624b-42a4-8b6c-b764d003010c.html",
+   "d": 1796977942
+  },
+  {
+   "s": "Guardian",
+   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+   "u": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+   "d": 1796990406
   }
  ]
 }
