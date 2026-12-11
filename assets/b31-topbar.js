@@ -116,10 +116,14 @@
     return h + "<i>:</i>" + m;
   }
   function offset(tz) {
-    var now = new Date();
-    var a = new Date(now.toLocaleString("en-US", { timeZone: tz }));
-    var b = new Date(now.toLocaleString("en-US", { timeZone: CITIES[0].tz }));
-    var d = Math.round((a - b) / 36e5 * 2) / 2;
+    function wall(z) {
+      var o = {};
+      new Intl.DateTimeFormat("en-US", { year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: z })
+        .formatToParts(new Date()).forEach(function (x) { o[x.type] = +x.value; });
+      return Date.UTC(o.year, o.month - 1, o.day, o.hour % 24, o.minute);
+    }
+    var d = Math.round((wall(tz) - wall(CITIES[0].tz)) / 36e5 * 2) / 2;
+    if (isNaN(d)) return "";
     return d === 0 ? "" : (d > 0 ? "+" : "−") + Math.abs(d) + "h";
   }
   function wx(i) {
