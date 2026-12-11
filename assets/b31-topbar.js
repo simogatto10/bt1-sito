@@ -200,7 +200,7 @@
     });
   }
   function loadNews(i) {
-    if (i >= NEWS_URLS.length) { bar.querySelector(".nw").style.visibility = "hidden"; return; }
+    if (i >= NEWS_URLS.length) { bar.querySelector(".nw").style.display = "none"; return; }
     fetch(NEWS_URLS[i] + "?v=" + Math.floor(Date.now() / 6e5), { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (d) { if (!d.items || !d.items.length) throw 0; renderNews(d.items); })
@@ -209,6 +209,6 @@
   if (!EXT) loadNews(0);
   else window.B31TB_LOAD({
     weather: function (list) { list.forEach(function (w, i) { if (w && !isNaN(w.temp)) WX[i] = w; }); tick(); },
-    news: function (items) { if (items && items.length) { bar.querySelector(".nw").style.visibility = ""; renderNews(items); } else bar.querySelector(".nw").style.visibility = "hidden"; }
+    news: function (items) { if (items && items.length) { bar.querySelector(".nw").style.display = ""; renderNews(items); } else bar.querySelector(".nw").style.display = "none"; }
   });
 })();
