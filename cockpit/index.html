@@ -54,11 +54,50 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 .main-c{background:var(--ink);color:#fff;border:0}.main-c p{color:#c3cdd6!important}.badge{align-self:flex-start;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 12px;font-weight:700}
 .b-op{background:#e7a3b8;color:#3a0718}.b-demo{background:var(--soft);color:var(--mu)}.go{margin-top:auto;font-weight:700}.main-c .go{color:#fff}.demo{opacity:.85}
 @media(max-width:760px){.opt{grid-template-columns:minmax(0,1fr)}}
+
+.lock{margin-top:36px;max-width:440px}.lock .card{display:flex;flex-direction:column;gap:14px}
+.lock label{font-size:14px;color:var(--mu)}.lock input[type=password]{font:inherit;padding:12px 14px;border:1px solid var(--ln);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.lock .rm{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink)}.lock .rm input{width:20px;height:20px;accent-color:var(--ac)}
+.lock button{font:inherit;font-weight:600;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:13px 22px;cursor:pointer}.lock button:hover{background:var(--ac)}
+.lock .err{color:var(--ac);font-size:14px;min-height:1.2em;margin:0}.lock .hint{font-size:13px;color:var(--mu);margin:0}
+.out{font-size:13px;color:var(--mu);margin-top:22px}.out button{font:inherit;background:none;border:0;color:var(--mu);text-decoration:underline;cursor:pointer;padding:0}
 </style></head><body class="ck">
 <header><div class="wrap hd"><a class="logo" href="/it.html"><img src="/logo-b31.png" alt="B31 Industrial Sales &amp; Consulting" width="900" height="329"></a><span class="lng" style="margin-left:auto;display:inline"><a href="/it.html">IT</a> / <a href="/">EN</a> / <a href="/es.html">ES</a></span></div></header>
 <main><div class="wrap"><p class="kick">Area riservata · Private area · Área privada</p><h1 style="font-size:clamp(36px,5vw,60px)">Virtual Cockpit<br><em>B31</em></h1>
 <p class="lead" style="color:var(--mu);margin-top:18px;max-width:640px">Il cruscotto commerciale di B31 per le aziende mandanti.</p>
-<div class="opt"><a href="https://claude.ai/artifact/6TgvtmkjxigzfjjLzNNiBf" target="_blank" rel="noopener"><div class="card main-c"><span class="badge b-op">Operativo</span><h3 style="font-size:26px;margin:0">B31 Virtual Cockpit</h3><p>Il cruscotto di lavoro con dati aggiornati dal vivo: dossier, offerte, rete dealer delle mandanti, mappa LATAM, viaggi, calendario e documenti.</p><span class="go">Apri →</span></div></a>
-<a href="/cockpit/demo/" class="demo"><div class="card"><span class="badge b-demo">Demo</span><h3 style="margin:0">Demo</h3><p>Lo stesso cockpit, con tutte le funzioni, collegato a un foglio Google con tre aziende mandanti e clienti di fantasia.</p><span class="go">Apri demo →</span></div></a></div>
-<p style="color:var(--mu);font-size:14px;margin-top:28px">Accesso con il proprio account · Access with your own account · Acceso con tu propia cuenta</p></div></main>
+<div id="lock" class="lock" hidden><form class="card" id="lf" autocomplete="on">
+<label for="pw">Password · Password · Contraseña</label>
+<input type="password" id="pw" name="password" autocomplete="current-password" required>
+<label class="rm"><input type="checkbox" id="rm" checked> Ricorda questo dispositivo · Remember this device</label>
+<button type="submit">Entra →</button><p class="err" id="er" role="alert"></p>
+<p class="hint">Dal telefono puoi entrare anche inquadrando il tuo QR personale.</p></form></div>
+<div id="area"></div><p class="out" id="out" hidden><button type="button" id="lo">Esci e dimentica questo dispositivo</button></p>
+<script id="b31p" type="application/json">{"s":"u7BY8EWfV97O4NQvo6Lwvw","i":250000,"iv":"G6czaJiBQysk8zrC","ct":"lL_4LVR744Be93h_sIePhvvjCtnDUCb-Zxt8yZQMTFRnhbuJJjP2B80bIKv9pG0iYctAj2EJH0wjgHK1dc-UYEfDyWyqABywJycszb6embD1h1MQvPTxPAOti150c5pDXhWgnup4iGZ_KsIg1Dkr7EcmTgzVzHAR15LAclhi9qqLBQmgsMAC09uWnZLNgrJgqOmUjy5OHn4LSqNDmTPCdWkDRbGjTcjAG08P8gl3Htzm29HK_rkM_hkl36uthHl_XSOyoxWXn67bpyJqDxtyHN-dG7OpyCN4JOhhCArWjGSyYNKAiTHOHqGQLjxQc1AQ_gYzFqKxhbE6LttPTTLd8R5vjZ9BLx94_W4dTgB1MkjsN1eTomOaWoZQN6x-3VOLVLsr5_RXLJLnNJkS_buNIAVZL6cTxWtwpXy3aBYudStQC_LpbIgAxl7h4dYGcLAMxTMduPdIHbofQz_geLZQ7AqRzONBVBu4SSkUhhxw6ESl-qDDhLso3YBdH7s77vtc-IEy1bHAJ1KuM_qbE693vP0wU-D7NPru9EUk53cCjTlmPL3m84ChtgVT1M7AaCxQ44W6R7--si4Xe06dj0xbivaqA0wSkcwvwM4SLY_u-xPvs87vDerk0S7Ta_oCZddL46eEQzDIJj6xcVNUGDotULhICzxajqBSoPiiQv0l_Q850RYiuDiKHyUzAPu92GpWO27CJyvfwWmuSGczUeS40q0DlzRNMJgA6gjwMCFHmVVfzvnAV9qYp_GRhwJOKv6sRhlFIBU268wAEI4_TAnVD5CnfXlnIv4q6LZI63ypgWfFy170EuM3oYcCqU5Xo0RDGbu0zukXNewYlWwqEmP9_drR2Dk_JfHX2MLA26CRFP92xGn0Y2R7SxvsucCTwhjP3Mz6X67LuYU3SsOIzAcWFIQ5UP852R_ycmjmVT5qCUg3Gbj1oI6axWIrqsgSLACennnq6iYOC8zm2iHVXXxXzqhlu6BRWpcFQEQ"}</script>
+<script>
+(function(){
+var P=JSON.parse(document.getElementById('b31p').textContent),K='b31_cockpit_key';
+function d64(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
+function e64(u){var s='';for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function get(st){try{return window[st].getItem(K)}catch(e){return null}}
+function put(st,v){try{window[st].setItem(K,v)}catch(e){}}
+function del(){try{localStorage.removeItem(K)}catch(e){}try{sessionStorage.removeItem(K)}catch(e){}}
+async function open(raw){var k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);var t=await crypto.subtle.decrypt({name:'AES-GCM',iv:d64(P.iv)},k,d64(P.ct));return new TextDecoder().decode(t)}
+async function show(raw,remember){var h=await open(raw);document.getElementById('area').innerHTML=h;document.getElementById('lock').hidden=true;document.getElementById('out').hidden=false;
+ var v=e64(raw);if(remember)put('localStorage',v);else put('sessionStorage',v);return true}
+async function start(){
+ var m=location.hash.match(/k=([A-Za-z0-9_-]+)/);
+ if(m){history.replaceState(null,'',location.pathname);try{await show(d64(m[1]),true);return}catch(e){}}
+ var s=get('localStorage')||get('sessionStorage');
+ if(s){try{await show(d64(s),!!get('localStorage'));return}catch(e){del()}}
+ document.getElementById('lock').hidden=false;document.getElementById('pw').focus();
+}
+document.getElementById('lf').addEventListener('submit',async function(ev){ev.preventDefault();var er=document.getElementById('er');er.textContent='Verifica…';
+ try{var pw=document.getElementById('pw').value.replace(/\s+/g,'').toUpperCase();
+ var b=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
+ var raw=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:d64(P.s),iterations:P.i,hash:'SHA-256'},b,256));
+ await show(raw,document.getElementById('rm').checked);er.textContent=''}catch(e){er.textContent='Password non corretta.'}});
+document.getElementById('lo').addEventListener('click',function(){del();location.reload()});
+start();
+})();
+</script></div></main>
 <footer><div class="wrap"><span>© 2026 B31 Industrial Sales &amp; Consulting</span><span class="r"><a href="/it.html">bt1.it</a></span><p class="cred">Business intelligence realizzata da <b>B31 Software Department</b></p></div></footer></body></html>
