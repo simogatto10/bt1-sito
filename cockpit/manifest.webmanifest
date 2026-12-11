@@ -1,0 +1,14 @@
+{
+  "name": "B31 Virtual Cockpit",
+  "short_name": "B31 Cockpit",
+  "start_url": "/cockpit/?app=1",
+  "scope": "/cockpit/",
+  "display": "standalone",
+  "background_color": "#0e2738",
+  "theme_color": "#0e2738",
+  "icons": [
+    { "src": "/cockpit/icone/cockpit-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/cockpit/icone/cockpit-icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/cockpit/icone/cockpit-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
