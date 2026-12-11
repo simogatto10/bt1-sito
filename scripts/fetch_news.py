@@ -62,7 +62,8 @@ def main():
                 items = parse(raw, name)
                 print(f"{name}: {len(items)} titoli recenti da {url}")
                 if not items:
-                    print("   inizio risposta:", raw[:300], file=sys.stderr)
+                    i0 = raw.find(b"<item")
+                    print("   primo item:", raw[i0:i0 + 700], file=sys.stderr)
             except Exception as e:
                 print(f"{name}: errore {e} su {url}", file=sys.stderr)
             if items:
