@@ -1,55 +1,77 @@
 {
- "updated": "2026-12-11T12:30:49Z",
+ "updated": "2026-12-11T12:32:10Z",
  "items": [
   {
    "s": "NYT",
    "t": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
-   "u": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
+   "u": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+   "d": 1796983333
   },
   {
-   "s": "CNN",
-   "t": "Trump pleads not guilty to 34 felony counts",
-   "u": "https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html"
+   "s": "BBC",
+   "t": "Car bomb kills Ukrainian general in centre of Kyiv",
+   "u": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "d": 1796992289
   },
   {
    "s": "NYT",
    "t": "What to Know About the U.S. Blockade of Cuba",
-   "u": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+   "u": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+   "d": 1796989556
   },
   {
-   "s": "CNN",
-   "t": "READ: Trump indictment related to hush money payment",
-   "u": "https://cnn.it/411KYN7"
+   "s": "BBC",
+   "t": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "u": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "d": 1796989239
   },
   {
    "s": "NYT",
    "t": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-   "u": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html"
+   "u": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+   "d": 1796960034
   },
   {
-   "s": "CNN",
-   "t": "Russian authorities detain suspect over St. Petersburg cafe blast",
-   "u": "https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html"
+   "s": "BBC",
+   "t": "Eritreans flee to the mountains as military call-up intensifies",
+   "u": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+   "d": 1796976162
   },
   {
    "s": "NYT",
    "t": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-   "u": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+   "u": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+   "d": 1796965268
   },
   {
-   "s": "CNN",
-   "t": "Hundreds of millions at risk from Chinese shopping app malware",
-   "u": "https://cnn.it/40OSomK"
+   "s": "BBC",
+   "t": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "u": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "d": 1796962658
   },
   {
    "s": "NYT",
    "t": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-   "u": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
+   "u": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+   "d": 1796983165
+  },
+  {
+   "s": "BBC",
+   "t": "Internet-famous monkey Punch dies aged one",
+   "u": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+   "d": 1796986551
   },
   {
    "s": "NYT",
    "t": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
-   "u": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html"
+   "u": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+   "d": 1796949770
+  },
+  {
+   "s": "BBC",
+   "t": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "u": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+   "d": 1796949724
   }
  ]
 }
