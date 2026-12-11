@@ -7,11 +7,9 @@ from email.utils import parsedate_to_datetime
 
 FEEDS = [
     ("NYT", ["https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"]),
-    ("CNN", ["http://rss.cnn.com/rss/edition.rss", "http://rss.cnn.com/rss/cnn_topstories.rss",
-             "http://rss.cnn.com/rss/edition_world.rss"]),
     ("BBC", ["https://feeds.bbci.co.uk/news/world/rss.xml"]),
-    ("Corriere", ["https://xml2.corriereobjects.it/rss/homepage.xml", "https://www.corriere.it/rss/homepage.xml",
-                  "https://xml2.corriereobjects.it/rss/primo_piano.xml"]),
+    ("ANSA", ["https://www.ansa.it/sito/ansait_rss.xml", "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml"]),
+    ("Guardian", ["https://www.theguardian.com/world/rss"]),
 ]
 PER_SOURCE = 6
 MAX_AGE_DAYS = 3
@@ -62,8 +60,7 @@ def main():
                 items = parse(raw, name)
                 print(f"{name}: {len(items)} titoli recenti da {url}")
                 if not items:
-                    i0 = raw.find(b"<item")
-                    print("   primo item:", raw[i0:i0 + 700], file=sys.stderr)
+                    print("   nessun titolo recente in questo feed", file=sys.stderr)
             except Exception as e:
                 print(f"{name}: errore {e} su {url}", file=sys.stderr)
             if items:
