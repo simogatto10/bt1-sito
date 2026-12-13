@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:08:12Z",
+ "updated": "2026-12-13T10:00:15Z",
  "items": [
   {
    "s": "NYT",
@@ -9,9 +9,9 @@
   },
   {
    "s": "BBC",
-   "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "u": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-   "d": 1797109708
+   "t": "Volunteers give mattresses and food to those displaced by Serbian blast",
+   "u": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+   "d": 1797120147
   },
   {
    "s": "ANSA",
@@ -27,21 +27,21 @@
   },
   {
    "s": "NYT",
-   "t": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-   "d": 1797110639
+   "t": "Midterms End With Republican Victories in Louisiana House Runoffs",
+   "u": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+   "d": 1797137017
   },
   {
    "s": "BBC",
-   "t": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "u": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-   "d": 1797075193
+   "t": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "d": 1797104203
   },
   {
    "s": "ANSA",
-   "t": "Torna l'accoppiata Chalamet-Guadagnino per un film noir",
-   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/11/torna-laccoppiata-chalamet-guadagnino-per-un-film-noir_14a58c14-879c-4352-89b1-49337ece4e37.html",
-   "d": 1797015199
+   "t": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
+   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
+   "d": 1797086153
   },
   {
    "s": "Guardian",
@@ -57,15 +57,15 @@
   },
   {
    "s": "BBC",
-   "t": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-   "d": 1797104203
+   "t": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "u": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "d": 1797120803
   },
   {
    "s": "ANSA",
-   "t": "Monte Argentario vince per l'italia il Best Tourism Villages 2026",
-   "u": "https://www.ansa.it/canale_viaggi/regione/toscana/2026/12/11/monte-argentario-vince-per-litalia-il-best-tourism-villages-2026_59317598-d064-42ff-849d-bdfd4e6d57cf.html",
-   "d": 1797008793
+   "t": "Altari e delfini, a Bolsena riemerge un gigantesco santuario etrusco e romano - Esclusiva Ansa",
+   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/altari-e-delfini-a-bolsena-riemerge-un-gigantesco-santuario-etrusco-e-romano-esclusiva-ansa_cad761fe-3413-4a51-9ac9-4f9542a606a9.html",
+   "d": 1797067114
   },
   {
    "s": "Guardian",
@@ -81,33 +81,57 @@
   },
   {
    "s": "BBC",
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "u": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-   "d": 1797102184
+   "t": "500 applications and no luck: A top student's battle to find a job in China",
+   "u": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+   "d": 1797116395
+  },
+  {
+   "s": "ANSA",
+   "t": "Ghali, Lauro, Salmo, Annalisa, Bertè tra i Big di Sanremo. Tornano i Jalisse TUTTI I CANTANTI",
+   "u": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html",
+   "d": 1797092467
+  },
+  {
+   "s": "Guardian",
+   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+   "u": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+   "d": 1796990406
+  },
+  {
+   "s": "NYT",
+   "t": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "u": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "d": 1797141722
+  },
+  {
+   "s": "BBC",
+   "t": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "u": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+   "d": 1797135201
   },
   {
    "s": "ANSA",
    "t": "L'elfo dispettoso, la mania social per Natale",
    "u": "https://www.ansa.it/canale_lifestyle/notizie/teen/2026/12/10/lelfo-dispettoso-la-mania-social-per-natale_b80c04f5-9afd-431e-b0d7-bbb1d5993941.html",
-   "d": 1797013995
+   "d": 1797115794
   },
   {
    "s": "Guardian",
-   "t": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "u": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "d": 1796882420
+   "t": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "u": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+   "d": 1796970196
   },
   {
    "s": "NYT",
-   "t": "Trump Expands Use of Political Appointees Across Federal Government",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-   "d": 1797069626
+   "t": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
+   "u": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
+   "d": 1797139948
   },
   {
    "s": "BBC",
-   "t": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "u": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "d": 1797079479
+   "t": "Escaped tiger recaptured alive in India after a week on loose",
+   "u": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+   "d": 1797128754
   },
   {
    "s": "ANSA",
@@ -117,33 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-   "u": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-   "d": 1796882420
-  },
-  {
-   "s": "NYT",
-   "t": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-   "u": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-   "d": 1797104490
-  },
-  {
-   "s": "BBC",
-   "t": "Ex-Catalan president renews independence call after returning to Spain from exile",
-   "u": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-   "d": 1797083791
-  },
-  {
-   "s": "ANSA",
-   "t": "Villa Adriana 'inedita' di Aurigemma, in mostra la rinascita negli anni '50",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/villa-adriana-inedita-di-aurigemma-in-mostra-la-rinascita-negli-anni-50_b6c359d4-624b-42a4-8b6c-b764d003010c.html",
-   "d": 1796977942
-  },
-  {
-   "s": "Guardian",
-   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-   "u": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-   "d": 1796990406
+   "t": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+   "u": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+   "d": 1796933580
   }
  ]
 }
