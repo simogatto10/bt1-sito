@@ -1,47 +1,119 @@
 {
- "updated": "2026-12-14T01:56:42Z",
+ "updated": "2026-12-14T17:29:07Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "d": 1797201866
+   "t": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
+   "u": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+   "d": 1797266532
   },
   {
    "s": "BBC",
-   "t": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-   "d": 1797195581
+   "t": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "u": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "d": 1797260623
   },
   {
    "s": "ANSA",
-   "t": "Le stelle cadenti di dicembre illuminano il cielo",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/13/le-stelle-cadenti-di-dicembre-illuminano-il-cielo_bf2a51e8-bebf-41a5-a850-c45e587a3289.html",
-   "d": 1797148631
+   "t": "Il Telegraph incorona Lo Splendido di Portofino miglior hotel al mondo",
+   "u": "https://www.ansa.it/canale_viaggi/regione/liguria/2026/12/12/il-telegraph-incorona-lo-splendido-di-portofino-miglior-hotel-al-mondo_c169a8ee-9286-4c35-a435-f3b299a7bbcc.html",
+   "d": 1797189348
   },
   {
    "s": "Guardian",
-   "t": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-   "d": 1796989698
+   "t": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+   "u": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+   "d": 1797255219
   },
   {
    "s": "NYT",
-   "t": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
-   "u": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
-   "d": 1797209076
+   "t": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+   "u": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+   "d": 1797242619
   },
   {
    "s": "BBC",
-   "t": "Smoke rises from site of Serbia blast as cause remains unclear",
-   "u": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-   "d": 1797158288
+   "t": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "d": 1797264182
   },
   {
    "s": "ANSA",
-   "t": "Da algoritmocene a slopaganda, le parole dell'anno Treccani",
-   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/da-algoritmocene-a-slopaganda-le-parole-dellanno-treccani_53ba9c60-e8b8-4a15-8658-8e32335a5d0d.html",
-   "d": 1797086153
+   "t": "'La Venere elettrica' tra commedia romantica e feuilleton",
+   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/13/la-venere-elettrica-tra-commedia-romantica-e-feuilleton_e68a0d56-7d0f-4551-9b31-dd39c75adfd5.html",
+   "d": 1797188799
+  },
+  {
+   "s": "Guardian",
+   "t": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "u": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "d": 1797242274
+  },
+  {
+   "s": "NYT",
+   "t": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+   "u": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+   "d": 1797255153
+  },
+  {
+   "s": "BBC",
+   "t": "Burnham says he will call out Putin if he joins G20 via video",
+   "u": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "d": 1797239749
+  },
+  {
+   "s": "ANSA",
+   "t": "La sonda Voyager 1 torna a inviare dati verso la Terra",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/14/la-sonda-voyager-1-torna-a-inviare-dati-verso-la-terra_8a436ab3-e27c-46c9-8678-139214740db0.html",
+   "d": 1797263930
+  },
+  {
+   "s": "Guardian",
+   "t": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "u": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+   "d": 1797224427
+  },
+  {
+   "s": "NYT",
+   "t": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
+   "u": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
+   "d": 1797261497
+  },
+  {
+   "s": "BBC",
+   "t": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "u": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+   "d": 1797265399
+  },
+  {
+   "s": "ANSA",
+   "t": "Telemedicina, solo il 13,6% degli italiani la utilizza nel privato",
+   "u": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/13/telemedicina-solo-il-136-degli-italiani-la-utilizza-nel-privato_c13914f1-acf1-40e2-bddf-513ba4c7293a.html",
+   "d": 1797164537
+  },
+  {
+   "s": "Guardian",
+   "t": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+   "u": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+   "d": 1797258894
+  },
+  {
+   "s": "NYT",
+   "t": "Best Songs of 2026",
+   "u": "https://www.nytimes.com/2026/12/14/arts/music/best-pop-songs.html",
+   "d": 1797242469
+  },
+  {
+   "s": "BBC",
+   "t": "Race to find survivors as dozens feared trapped in India coal mine",
+   "u": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "d": 1797231465
+  },
+  {
+   "s": "ANSA",
+   "t": "Nuove luci per il Ponte di Tiberio di Rimini restaurato",
+   "u": "https://www.ansa.it/canale_viaggi/regione/emiliaromagna/2026/12/13/nuove-luci-per-il-ponte-di-tiberio-di-rimini-restaurato_1faf7e80-0024-43ba-b668-6065ffd4bc50.html",
+   "d": 1797189329
   },
   {
    "s": "Guardian",
@@ -51,15 +123,15 @@
   },
   {
    "s": "NYT",
-   "t": "Philadelphia to Host 2028 Democratic National Convention",
-   "u": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-   "d": 1797204072
+   "t": "The Deepening Challenges Facing A.I. Data Center Companies",
+   "u": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+   "d": 1797264249
   },
   {
    "s": "BBC",
-   "t": "A year on from Bondi shooting, a divided Australia looks for hope",
-   "u": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-   "d": 1797188562
+   "t": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "u": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "d": 1797257496
   },
   {
    "s": "ANSA",
@@ -69,81 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-   "u": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-   "d": 1796990406
-  },
-  {
-   "s": "NYT",
-   "t": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
-   "u": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-   "d": 1797209319
-  },
-  {
-   "s": "BBC",
-   "t": "Republicans win last two House seats of midterms following Louisiana runoffs",
-   "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-   "d": 1797161620
-  },
-  {
-   "s": "ANSA",
-   "t": "L'elfo dispettoso, la mania social per Natale",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/teen/2026/12/10/lelfo-dispettoso-la-mania-social-per-natale_b80c04f5-9afd-431e-b0d7-bbb1d5993941.html",
-   "d": 1797115794
-  },
-  {
-   "s": "Guardian",
-   "t": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "u": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-   "d": 1796970196
-  },
-  {
-   "s": "NYT",
-   "t": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-   "u": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-   "d": 1797199349
-  },
-  {
-   "s": "BBC",
-   "t": "TV actor Lee Majors dies aged 87",
-   "u": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-   "d": 1797180192
-  },
-  {
-   "s": "ANSA",
-   "t": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
-   "d": 1797069900
-  },
-  {
-   "s": "Guardian",
-   "t": "French journalist accused of making up visit to North Korea for new book",
-   "u": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-   "d": 1796995759
-  },
-  {
-   "s": "NYT",
-   "t": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
-   "u": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-   "d": 1797200042
-  },
-  {
-   "s": "BBC",
-   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-   "d": 1797132990
-  },
-  {
-   "s": "ANSA",
-   "t": "Villa Adriana 'inedita' di Aurigemma, in mostra la rinascita negli anni '50",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/villa-adriana-inedita-di-aurigemma-in-mostra-la-rinascita-negli-anni-50_b6c359d4-624b-42a4-8b6c-b764d003010c.html",
-   "d": 1796977942
-  },
-  {
-   "s": "Guardian",
-   "t": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-   "u": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-   "d": 1796985132
+   "t": "Japan sentences remote ringleader of tokuryū crime gang to death",
+   "u": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+   "d": 1797255909
   }
  ]
 }
