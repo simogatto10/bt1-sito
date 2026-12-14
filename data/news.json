@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-13T10:00:15Z",
+ "updated": "2026-12-14T01:56:42Z",
  "items": [
   {
    "s": "NYT",
-   "t": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
-   "d": 1797098374
+   "t": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+   "u": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+   "d": 1797201866
   },
   {
    "s": "BBC",
-   "t": "Volunteers give mattresses and food to those displaced by Serbian blast",
-   "u": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-   "d": 1797120147
+   "t": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "d": 1797195581
   },
   {
    "s": "ANSA",
-   "t": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
-   "d": 1797069900
+   "t": "Le stelle cadenti di dicembre illuminano il cielo",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/13/le-stelle-cadenti-di-dicembre-illuminano-il-cielo_bf2a51e8-bebf-41a5-a850-c45e587a3289.html",
+   "d": 1797148631
   },
   {
    "s": "Guardian",
@@ -27,15 +27,15 @@
   },
   {
    "s": "NYT",
-   "t": "Midterms End With Republican Victories in Louisiana House Runoffs",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
-   "d": 1797137017
+   "t": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+   "u": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+   "d": 1797209076
   },
   {
    "s": "BBC",
-   "t": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "u": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-   "d": 1797104203
+   "t": "Smoke rises from site of Serbia blast as cause remains unclear",
+   "u": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "d": 1797158288
   },
   {
    "s": "ANSA",
@@ -45,45 +45,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-   "d": 1796924571
+   "t": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+   "u": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+   "d": 1797211442
   },
   {
    "s": "NYT",
-   "t": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
-   "d": 1797069686
+   "t": "Philadelphia to Host 2028 Democratic National Convention",
+   "u": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+   "d": 1797204072
   },
   {
    "s": "BBC",
-   "t": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-   "u": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "d": 1797120803
-  },
-  {
-   "s": "ANSA",
-   "t": "Altari e delfini, a Bolsena riemerge un gigantesco santuario etrusco e romano - Esclusiva Ansa",
-   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/12/altari-e-delfini-a-bolsena-riemerge-un-gigantesco-santuario-etrusco-e-romano-esclusiva-ansa_cad761fe-3413-4a51-9ac9-4f9542a606a9.html",
-   "d": 1797067114
-  },
-  {
-   "s": "Guardian",
-   "t": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-   "u": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-   "d": 1796904027
-  },
-  {
-   "s": "NYT",
-   "t": "ICE Claims Authority to Investigate Its Own Shootings",
-   "u": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-   "d": 1797099672
-  },
-  {
-   "s": "BBC",
-   "t": "500 applications and no luck: A top student's battle to find a job in China",
-   "u": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-   "d": 1797116395
+   "t": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "u": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+   "d": 1797188562
   },
   {
    "s": "ANSA",
@@ -99,15 +75,15 @@
   },
   {
    "s": "NYT",
-   "t": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
-   "u": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
-   "d": 1797141722
+   "t": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
+   "u": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
+   "d": 1797209319
   },
   {
    "s": "BBC",
-   "t": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-   "u": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-   "d": 1797135201
+   "t": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "u": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "d": 1797161620
   },
   {
    "s": "ANSA",
@@ -123,27 +99,51 @@
   },
   {
    "s": "NYT",
-   "t": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
-   "u": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
-   "d": 1797139948
+   "t": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
+   "u": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+   "d": 1797199349
   },
   {
    "s": "BBC",
-   "t": "Escaped tiger recaptured alive in India after a week on loose",
-   "u": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-   "d": 1797128754
+   "t": "TV actor Lee Majors dies aged 87",
+   "u": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+   "d": 1797180192
   },
   {
    "s": "ANSA",
-   "t": "La stazione metro Colosseo Fori Imperiali è 'La più bella del mondo'",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/la-stazione-metro-colosseo-fori-imperiali-e-la-piu-bella-del-mondo_39ad7e0b-877f-4e4e-8b8a-3368b583b74f.html",
-   "d": 1796930340
+   "t": "Anthropic, l'IA potrebbe superare le capacità umane entro il 2028",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/11/anthropic-lia-potrebbe-superare-le-capacita-umane-entro-il-2028_883e1e00-737e-401b-83b6-f2baec7f0978.html",
+   "d": 1797069900
   },
   {
    "s": "Guardian",
-   "t": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-   "u": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-   "d": 1796933580
+   "t": "French journalist accused of making up visit to North Korea for new book",
+   "u": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+   "d": 1796995759
+  },
+  {
+   "s": "NYT",
+   "t": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+   "u": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+   "d": 1797200042
+  },
+  {
+   "s": "BBC",
+   "t": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "d": 1797132990
+  },
+  {
+   "s": "ANSA",
+   "t": "Villa Adriana 'inedita' di Aurigemma, in mostra la rinascita negli anni '50",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/10/villa-adriana-inedita-di-aurigemma-in-mostra-la-rinascita-negli-anni-50_b6c359d4-624b-42a4-8b6c-b764d003010c.html",
+   "d": 1796977942
+  },
+  {
+   "s": "Guardian",
+   "t": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+   "u": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+   "d": 1796985132
   }
  ]
 }
