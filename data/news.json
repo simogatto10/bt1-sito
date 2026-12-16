@@ -1,23 +1,47 @@
 {
- "updated": "2026-12-16T06:59:02Z",
+ "updated": "2026-12-16T17:58:30Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-   "u": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-   "d": 1797389268
+   "t": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+   "u": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+   "d": 1797442331
   },
   {
    "s": "BBC",
    "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
    "u": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-   "d": 1797400395
+   "d": 1797415356
   },
   {
    "s": "ANSA",
-   "t": "Salmo, il 29 maggio Lebonski Park 2027 a Fiera Milano",
-   "u": "https://www.ansa.it/sito/notizie/cultura/agenda/2026/12/14/salmo-il-29-maggio-lebonski-park-2027-a-fiera-milano_e4dfe4aa-5210-415c-828f-cf73b9bba135.html",
-   "d": 1797271261
+   "t": "Cos'è lo shadow banking e come funziona",
+   "u": "https://www.ansa.it/native/ansacom/2026/12/16/cose-lo-shadow-banking-e-come-funziona_998dd786-f62d-47e4-a32b-35614b4fbc43.html",
+   "d": 1797402169
+  },
+  {
+   "s": "Guardian",
+   "t": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+   "d": 1797438699
+  },
+  {
+   "s": "NYT",
+   "t": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+   "u": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+   "d": 1797441208
+  },
+  {
+   "s": "BBC",
+   "t": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "d": 1797440090
+  },
+  {
+   "s": "ANSA",
+   "t": "Bianca Balti: 'La vita non ha fatto che stupirmi, ho scoperto di avere l'Adhd'",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
+   "d": 1797435262
   },
   {
    "s": "Guardian",
@@ -27,21 +51,21 @@
   },
   {
    "s": "NYT",
-   "t": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-   "u": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
-   "d": 1797357142
+   "t": "New York’s Attorney General Opens Investigation Into Nvidia",
+   "u": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+   "d": 1797434440
   },
   {
    "s": "BBC",
-   "t": "G20 exposes rifts between Trump and allies on Russia",
-   "u": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-   "d": 1797385467
+   "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "u": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "d": 1797430978
   },
   {
    "s": "ANSA",
-   "t": "Il regalo perfetto? Non esiste e spesso diventa un esame",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/11/il-regalo-perfetto-non-esiste-e-spesso-diventa-un-esame_76fb661a-8709-4e12-946b-bad87717b945.html",
-   "d": 1797276395
+   "t": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
+   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+   "d": 1797422474
   },
   {
    "s": "Guardian",
@@ -51,21 +75,21 @@
   },
   {
    "s": "NYT",
-   "t": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
-   "u": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
-   "d": 1797391011
+   "t": "How Nvidia’s Chips Transformed A.I. Technology",
+   "u": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+   "d": 1797415589
   },
   {
    "s": "BBC",
-   "t": "Russia and Ukraine begin largest prisoner exchange of the war",
-   "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "d": 1797370358
+   "t": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "d": 1797439573
   },
   {
    "s": "ANSA",
-   "t": "Scoperta un'enigmatica struttura ai confini del Sistema Solare VIDEO",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/15/scoperta-unenigmatica-struttura-ai-confini-del-sistema-solare-video_b3b8e32e-8c24-48ba-ae89-eaab2dfb2dac.html",
-   "d": 1797315541
+   "t": "#ioleggoperché, nuovo record di donazioni per un totale di oltre 713.000 volumi",
+   "u": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/ioleggoperche-nuovo-record-di-donazioni-per-un-totale-di-oltre-713.000-volumi_a6fb08f8-7753-4aa5-8731-be970b6c6164.html",
+   "d": 1797355925
   },
   {
    "s": "Guardian",
@@ -75,21 +99,21 @@
   },
   {
    "s": "NYT",
-   "t": "5 Takeaways on the Charges in Alex Pretti’s Death",
-   "u": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
-   "d": 1797391853
+   "t": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+   "u": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "d": 1797379944
   },
   {
    "s": "BBC",
-   "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "u": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "d": 1797357763
+   "t": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "u": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+   "d": 1797430916
   },
   {
    "s": "ANSA",
-   "t": "Effetto Gta 6, lunghe sessioni potrebbero aumentare la confusione tra gioco e realtà",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/gaming_sport/2026/12/14/effetto-gta-6-lunghe-sessioni-potrebbero-aumentare-la-confusione-tra-gioco-e-realta_bb9c7158-9796-4e3a-a948-59b47283f028.html",
-   "d": 1797268408
+   "t": "Al Met in mostra il mare di Omero sulle rotte di Ulisse ed Ercole",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-di-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html",
+   "d": 1797354689
   },
   {
    "s": "Guardian",
@@ -99,51 +123,27 @@
   },
   {
    "s": "NYT",
-   "t": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
-   "u": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
-   "d": 1797368678
+   "t": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+   "u": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+   "d": 1797440075
   },
   {
    "s": "BBC",
-   "t": "AfD premier plans office to organise 'remigration' from eastern German state",
-   "u": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-   "d": 1797354158
+   "t": "Florida couple charged after pet raccoon kills baby at nursery",
+   "u": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+   "d": 1797443166
   },
   {
    "s": "ANSA",
-   "t": "'Agency' è la parola dell'anno per il Merriam-Webster, 'la capacità di agire'",
-   "u": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/agency-e-la-parola-dellanno-per-il-merriam-webster-la-capacita-di-agire_e9c80122-5575-441d-a003-f7b806c5573d.html",
-   "d": 1797266329
+   "t": "Dove comincia il viaggio, tredici itinerari italiani a bordo di treni d'epoca",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/itinerari/2026/12/15/dove-comincia-il-viaggio-tredici-itinerari-italiani-a-bordo-di-treni-depoca_25f20913-d488-468e-99b3-c1878de4a4b8.html",
+   "d": 1797354799
   },
   {
    "s": "Guardian",
-   "t": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-   "u": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-   "d": 1797224427
-  },
-  {
-   "s": "NYT",
-   "t": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "u": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-   "d": 1797379944
-  },
-  {
-   "s": "BBC",
-   "t": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-   "u": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-   "d": 1797363173
-  },
-  {
-   "s": "ANSA",
-   "t": "Cenacolo più accessibile, aumentano gli ingressi e il costo del biglietto",
-   "u": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/14/a-milano-dal-nuovo-anno-200-visitatori-al-giorno-in-piu-al-cenacolo_601c2866-4e1a-4fdc-8f1a-f8c2ffc00be6.html",
-   "d": 1797269272
-  },
-  {
-   "s": "Guardian",
-   "t": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-   "u": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-   "d": 1797355909
+   "t": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+   "u": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+   "d": 1797418896
   }
  ]
 }
