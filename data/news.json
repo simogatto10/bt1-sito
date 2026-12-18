@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-18T16:16:29Z",
+ "updated": "2026-12-18T20:37:09Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Live Updates: Mamdani and Hochul Attend Liang Jiecai’s Funeral",
+   "t": "Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral",
    "u": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
-   "d": 1797610483
+   "d": 1797625521
   },
   {
    "s": "BBC",
    "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "d": 1797606986
+   "d": 1797618179
   },
   {
    "s": "ANSA",
@@ -21,15 +21,87 @@
   },
   {
    "s": "Guardian",
+   "t": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "d": 1797624386
+  },
+  {
+   "s": "NYT",
+   "t": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+   "u": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+   "d": 1797611181
+  },
+  {
+   "s": "BBC",
+   "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "d": 1797623702
+  },
+  {
+   "s": "ANSA",
+   "t": "Addio Geneviève Bujold, l'Anna Bolena da Oscar, a 70 anni una scena di nudo",
+   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/18/addio-genevieve-bujold-lanna-bolena-da-oscar-a-70-anni-una-scena-di-nudo_490d8038-a27f-4814-97bd-fc260e5947d9.html",
+   "d": 1797623964
+  },
+  {
+   "s": "Guardian",
    "t": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
    "u": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
    "d": 1797544727
   },
   {
    "s": "NYT",
+   "t": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+   "u": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+   "d": 1797621844
+  },
+  {
+   "s": "BBC",
+   "t": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "d": 1797625434
+  },
+  {
+   "s": "ANSA",
+   "t": "Scoperto da un astrofilo un pianeta delle dimensioni della Terra VIDEO",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/18/scoperto-da-un-astrofilo-un-pianeta-delle-dimensioni-della-terra_afed6564-1a7a-4e29-a5c7-38ee770a72ff.html",
+   "d": 1797614919
+  },
+  {
+   "s": "Guardian",
+   "t": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+   "u": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+   "d": 1797500709
+  },
+  {
+   "s": "NYT",
    "t": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
    "u": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
    "d": 1797588050
+  },
+  {
+   "s": "BBC",
+   "t": "German states back commission to assess possible ban on far-right AfD",
+   "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "d": 1797609118
+  },
+  {
+   "s": "ANSA",
+   "t": "Alzheimer, diagnosi più affidabile grazie a nuovo test del sangue",
+   "u": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/18/alzheimer-diagnosi-piu-affidabile-grazie-a-nuovo-test-del-sangue_ff96521e-e333-42e8-9f41-e0fbb4c3faf7.html",
+   "d": 1797607997
+  },
+  {
+   "s": "Guardian",
+   "t": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+   "d": 1797438699
+  },
+  {
+   "s": "NYT",
+   "t": "Five Stunning Prices Approved by Medical Arbitrators",
+   "u": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+   "d": 1797608310
   },
   {
    "s": "BBC",
@@ -45,105 +117,33 @@
   },
   {
    "s": "Guardian",
-   "t": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-   "u": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-   "d": 1797500709
-  },
-  {
-   "s": "NYT",
-   "t": "Five Stunning Prices Approved by Medical Arbitrators",
-   "u": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-   "d": 1797608309
-  },
-  {
-   "s": "BBC",
-   "t": "German states back commission to assess possible ban on far-right AfD",
-   "u": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "d": 1797609118
-  },
-  {
-   "s": "ANSA",
-   "t": "A Natale e Capodanno 19 milioni di italiani in viaggio, giro d'affari di 16 miliardi",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/news/2026/12/18/a-natale-e-capodanno-19-milioni-di-italiani-in-viaggio-giro-daffari-di-16-miliardi_f6e9ef40-a530-49d2-88d9-2b256a788712.html",
-   "d": 1797609230
-  },
-  {
-   "s": "Guardian",
-   "t": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-   "u": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-   "d": 1797438699
-  },
-  {
-   "s": "NYT",
-   "t": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
-   "u": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
-   "d": 1797608687
-  },
-  {
-   "s": "BBC",
-   "t": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "u": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "d": 1797582147
-  },
-  {
-   "s": "ANSA",
-   "t": "Il rapper Luchè lancia DVLA, il suo brand di moda",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/moda/2026/12/17/il-rapper-luche-lancia-dvla-il-suo-brand-di-moda_83442bf7-1fc5-4e46-aa10-6a0184737f86.html",
-   "d": 1797545069
-  },
-  {
-   "s": "Guardian",
-   "t": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "d": 1797535302
-  },
-  {
-   "s": "NYT",
-   "t": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-   "u": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-   "d": 1797598986
-  },
-  {
-   "s": "BBC",
-   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "d": 1797580101
-  },
-  {
-   "s": "ANSA",
-   "t": "Al Sistina torna 'Mamma mia'. Ciavarro: \"E' stato un segno del destino\"",
-   "u": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/17/al-sistina-torna-mamma-mia.-ciavarro-e-stato-un-segno-del-destino_f2122baf-34f1-4288-ad8e-0554a006ec51.html",
-   "d": 1797529812
-  },
-  {
-   "s": "Guardian",
-   "t": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-   "u": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-   "d": 1797529974
+   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "d": 1797621793
   },
   {
    "s": "NYT",
    "t": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
    "u": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-   "d": 1797610082
+   "d": 1797611656
   },
   {
    "s": "BBC",
-   "t": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-   "u": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "d": 1797595020
+   "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "u": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "d": 1797623855
   },
   {
    "s": "ANSA",
-   "t": "Il Grande Gatsby di Fitzgerald settimo volume della Biblioteca del Salone del Libro",
-   "u": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/17/il-grande-gatsby-di-fitzgerald-settimo-volume-della-biblioteca-del-salone-del_122773b9-8ad5-460a-94d3-886bc80ef299.html",
-   "d": 1797528159
+   "t": "A Natale e Capodanno 19 milioni di italiani in viaggio, giro d'affari di 16 miliardi",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/news/2026/12/18/a-natale-e-capodanno-19-milioni-di-italiani-in-viaggio-giro-daffari-di-16-miliardi_f6e9ef40-a530-49d2-88d9-2b256a788712.html",
+   "d": 1797616785
   },
   {
    "s": "Guardian",
-   "t": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-   "u": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-   "d": 1797525524
+   "t": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+   "u": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+   "d": 1797614296
   }
  ]
 }
