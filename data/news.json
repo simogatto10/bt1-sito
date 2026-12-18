@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T22:49:28Z",
+ "updated": "2026-12-18T02:21:10Z",
  "items": [
   {
    "s": "NYT",
    "t": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
    "u": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-   "d": 1797547525
+   "d": 1797548946
   },
   {
    "s": "BBC",
    "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
    "u": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "d": 1797546097
+   "d": 1797551839
   },
   {
    "s": "ANSA",
@@ -33,9 +33,9 @@
   },
   {
    "s": "BBC",
-   "t": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "u": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "d": 1797506414
+   "t": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "u": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "d": 1797559330
   },
   {
    "s": "ANSA",
@@ -57,9 +57,9 @@
   },
   {
    "s": "BBC",
-   "t": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "u": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-   "d": 1797522952
+   "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "d": 1797549753
   },
   {
    "s": "ANSA",
@@ -81,9 +81,9 @@
   },
   {
    "s": "BBC",
-   "t": "Five countries first to receive cash from UN loss and damage climate fund",
-   "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797525514
+   "t": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "u": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "d": 1797553968
   },
   {
    "s": "ANSA",
@@ -99,15 +99,15 @@
   },
   {
    "s": "NYT",
-   "t": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
-   "u": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
-   "d": 1797537759
+   "t": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
+   "u": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+   "d": 1797544318
   },
   {
    "s": "BBC",
-   "t": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "u": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "d": 1797542429
+   "t": "Five countries first to receive cash from UN loss and damage climate fund",
+   "u": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "d": 1797525514
   },
   {
    "s": "ANSA",
@@ -117,15 +117,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Morocco appoints first ambassador to Israel to deepen ties",
-   "u": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "d": 1797288863
+   "t": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "d": 1797535302
   },
   {
    "s": "NYT",
-   "t": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-   "u": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-   "d": 1797544534
+   "t": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+   "u": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
+   "d": 1797537759
   },
   {
    "s": "BBC",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "u": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "d": 1797535302
+   "t": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+   "u": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+   "d": 1797529974
   }
  ]
 }
