@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T17:39:43Z",
+ "updated": "2026-12-19T21:21:07Z",
  "items": [
   {
    "s": "NYT",
    "t": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
    "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "d": 1797700376
+   "d": 1797710652
   },
   {
    "s": "BBC",
@@ -29,19 +29,19 @@
    "s": "NYT",
    "t": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
    "u": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-   "d": 1797701186
+   "d": 1797704273
   },
   {
    "s": "BBC",
-   "t": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "d": 1797695999
+   "t": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "d": 1797707558
   },
   {
    "s": "ANSA",
-   "t": "Giulietta e Romeo piace ai turisti, l'aeroporto cambi nome",
-   "u": "https://www.ansa.it/veneto/notizie/2026/12/19/giulietta-e-romeo-piace-ai-turisti-laeroporto-cambi-nome-_42f7b253-95cf-4b85-8717-27f8060bff5f.html",
-   "d": 1797699142
+   "t": "Sa Pipia 'e Tzùcuru, il dolce di Allai citato da Gramsci",
+   "u": "https://www.ansa.it/sardegna/notizie/2026/12/19/sa-pipia-e-tzucuru-il-dolce-di-allai-citato-da-gramsci_0f6defdd-de7d-44a8-9d13-f87577ca0fd2.html",
+   "d": 1797701588
   },
   {
    "s": "Guardian",
@@ -57,9 +57,9 @@
   },
   {
    "s": "BBC",
-   "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "d": 1797638094
+   "t": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "u": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "d": 1797695999
   },
   {
    "s": "ANSA",
@@ -81,51 +81,27 @@
   },
   {
    "s": "BBC",
-   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "d": 1797657213
+   "t": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "d": 1797707240
   },
   {
    "s": "ANSA",
-   "t": "Con l'aiuto dell’IA la formula per analcolici con il gusto dell’alcol",
-   "u": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/19/con-laiuto-dellia-la-formula-per-analcolici-con-il-gusto-dellalcol_617e81fa-90c0-49d6-a0c8-be74354719dd.html",
-   "d": 1797666673
+   "t": "Giulietta e Romeo piace ai turisti, l'aeroporto cambi nome",
+   "u": "https://www.ansa.it/veneto/notizie/2026/12/19/giulietta-e-romeo-piace-ai-turisti-laeroporto-cambi-nome-_42f7b253-95cf-4b85-8717-27f8060bff5f.html",
+   "d": 1797699142
   },
   {
    "s": "Guardian",
-   "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-   "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-   "d": 1797678036
+   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "d": 1797705188
   },
   {
    "s": "NYT",
-   "t": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
-   "u": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
-   "d": 1797692814
-  },
-  {
-   "s": "BBC",
-   "t": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "u": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-   "d": 1797685283
-  },
-  {
-   "s": "ANSA",
-   "t": "Justin Timberlake, 'a tre anni ho subito abusi sessuali'",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/18/justin-timberlake-a-tre-anni-ho-subito-abusi-sessuali_3a68d331-3679-44f4-9e44-4606d12d1ed5.html",
-   "d": 1797620100
-  },
-  {
-   "s": "Guardian",
-   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "d": 1797662996
-  },
-  {
-   "s": "NYT",
-   "t": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
-   "u": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
-   "d": 1797691687
+   "t": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+   "u": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+   "d": 1797694458
   },
   {
    "s": "BBC",
@@ -141,9 +117,33 @@
   },
   {
    "s": "Guardian",
-   "t": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-   "u": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-   "d": 1797626882
+   "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+   "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+   "d": 1797678036
+  },
+  {
+   "s": "NYT",
+   "t": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+   "u": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+   "d": 1797614835
+  },
+  {
+   "s": "BBC",
+   "t": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "u": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+   "d": 1797655667
+  },
+  {
+   "s": "ANSA",
+   "t": "Con l'aiuto dell’IA la formula per analcolici con il gusto dell’alcol",
+   "u": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/19/con-laiuto-dellia-la-formula-per-analcolici-con-il-gusto-dellalcol_617e81fa-90c0-49d6-a0c8-be74354719dd.html",
+   "d": 1797666673
+  },
+  {
+   "s": "Guardian",
+   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "d": 1797662996
   }
  ]
 }
