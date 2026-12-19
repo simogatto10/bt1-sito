@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:31:20Z",
+ "updated": "2026-12-19T06:14:20Z",
  "items": [
   {
    "s": "NYT",
@@ -53,13 +53,13 @@
    "s": "NYT",
    "t": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
    "u": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-   "d": 1797624663
+   "d": 1797624664
   },
   {
    "s": "BBC",
    "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "d": 1797630315
+   "d": 1797657213
   },
   {
    "s": "ANSA",
@@ -75,15 +75,15 @@
   },
   {
    "s": "NYT",
-   "t": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-   "u": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-   "d": 1797608762
+   "t": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+   "u": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+   "d": 1797645434
   },
   {
    "s": "BBC",
-   "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "d": 1797623702
+   "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "u": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+   "d": 1797651204
   },
   {
    "s": "ANSA",
@@ -99,15 +99,15 @@
   },
   {
    "s": "NYT",
-   "t": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
-   "u": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
-   "d": 1797628955
+   "t": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+   "u": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+   "d": 1797650461
   },
   {
    "s": "BBC",
-   "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "d": 1797639950
+   "t": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "d": 1797623702
   },
   {
    "s": "ANSA",
@@ -117,21 +117,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-   "u": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-   "d": 1797626882
+   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "d": 1797656926
   },
   {
    "s": "NYT",
-   "t": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-   "u": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-   "d": 1797621844
+   "t": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "u": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+   "d": 1797653107
   },
   {
    "s": "BBC",
-   "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "u": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "d": 1797628704
+   "t": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "u": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "d": 1797640430
   },
   {
    "s": "ANSA",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "d": 1797621793
+   "t": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "u": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+   "d": 1797626882
   }
  ]
 }
