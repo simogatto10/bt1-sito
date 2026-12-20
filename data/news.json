@@ -1,41 +1,17 @@
 {
- "updated": "2026-12-20T06:22:53Z",
+ "updated": "2026-12-20T13:21:55Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "u": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "d": 1797739654
+   "t": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "d": 1797769597
   },
   {
    "s": "BBC",
-   "t": "Dozens injured as Israel anti-government protests turn violent",
+   "t": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
    "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "d": 1797745721
-  },
-  {
-   "s": "ANSA",
-   "t": "++ Crolla muro di contenimento, morte due amiche nell'auto parcheggiata ++",
-   "u": "https://www.ansa.it/sito/notizie/flash/2026/12/20/-crolla-muro-di-contenimento-morte-due-amiche-nellauto-parcheggiata-_f454749d-ae4b-4f23-b271-5e822249fd90.html",
-   "d": 1797746633
-  },
-  {
-   "s": "Guardian",
-   "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "d": 1797746459
-  },
-  {
-   "s": "NYT",
-   "t": "JD Vance Is Jeered During Speech at Conservative Conference",
-   "u": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-   "d": 1797742922
-  },
-  {
-   "s": "BBC",
-   "t": "Serbia seeks international help to investigate factory explosion",
-   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797732053
+   "d": 1797765262
   },
   {
    "s": "ANSA",
@@ -45,27 +21,51 @@
   },
   {
    "s": "Guardian",
+   "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "d": 1797746459
+  },
+  {
+   "s": "NYT",
+   "t": "10 Ways Science Is Under Siege",
+   "u": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "d": 1797763082
+  },
+  {
+   "s": "BBC",
+   "t": "Serbia seeks international help to investigate factory explosion",
+   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "d": 1797732053
+  },
+  {
+   "s": "ANSA",
+   "t": "Trovati 16 nuovi coronavirus in pipistrelli conservati nei musei",
+   "u": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/20/trovati-16-nuovi-coronavirus-in-pipistrelli-conservati-nei-musei_2c7bd574-7260-4411-951c-4e89ba3f4b39.html",
+   "d": 1797753452
+  },
+  {
+   "s": "Guardian",
    "t": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
    "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
    "d": 1797624386
   },
   {
    "s": "NYT",
-   "t": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-   "u": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-   "d": 1797694458
+   "t": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "d": 1797749503
   },
   {
    "s": "BBC",
-   "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "d": 1797744403
+   "t": "Jordan executes three men over deadly church shooting",
+   "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "d": 1797766345
   },
   {
    "s": "ANSA",
-   "t": "Sa Pipia 'e Tzùcuru, il dolce di Allai citato da Gramsci",
-   "u": "https://www.ansa.it/sardegna/notizie/2026/12/19/sa-pipia-e-tzucuru-il-dolce-di-allai-citato-da-gramsci_0f6defdd-de7d-44a8-9d13-f87577ca0fd2.html",
-   "d": 1797701588
+   "t": "Capodanno con Monet, a tavola con le ricette della sua famiglia",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/19/capodanno-con-monet-a-tavola-con-le-ricette-della-sua-famiglia_80c6ec46-499c-4aae-ab76-494644efe5e7.html",
+   "d": 1797716752
   },
   {
    "s": "Guardian",
@@ -75,9 +75,9 @@
   },
   {
    "s": "NYT",
-   "t": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-   "u": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-   "d": 1797727550
+   "t": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "d": 1797761108
   },
   {
    "s": "BBC",
@@ -87,33 +87,33 @@
   },
   {
    "s": "ANSA",
-   "t": "'Un costume ispirato al Dalai Lama', in Cina annullata l'anteprima di Dune 3",
-   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/un-costume-ispirato-al-dalai-lama-in-cina-annullata-lanteprima-di-dune-3_7e9963a6-a11e-4aa7-9a0c-bb7a84c2c58b.html",
-   "d": 1797700747
+   "t": "Sulla neve italiana più bella tra novità e risparmi online",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/mare_monti/2026/12/16/sulla-neve-italiana-piu-bella-tra-novita-e-risparmi-online_85559af3-501b-4d97-92d1-14c6ef1369e4.html",
+   "d": 1797529363
   },
   {
    "s": "Guardian",
-   "t": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-   "u": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-   "d": 1797500709
+   "t": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "d": 1797771606
   },
   {
    "s": "NYT",
-   "t": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
-   "u": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
-   "d": 1797623179
+   "t": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "u": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "d": 1797760838
   },
   {
    "s": "BBC",
-   "t": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "u": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "d": 1797707558
+   "t": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "d": 1797772283
   },
   {
    "s": "ANSA",
-   "t": "Giulietta e Romeo piace ai turisti, l'aeroporto cambi nome",
-   "u": "https://www.ansa.it/veneto/notizie/2026/12/19/giulietta-e-romeo-piace-ai-turisti-laeroporto-cambi-nome-_42f7b253-95cf-4b85-8717-27f8060bff5f.html",
-   "d": 1797699142
+   "t": "'Un costume ispirato al Dalai Lama', in Cina annullata l'anteprima di Dune 3",
+   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/un-costume-ispirato-al-dalai-lama-in-cina-annullata-lanteprima-di-dune-3_7e9963a6-a11e-4aa7-9a0c-bb7a84c2c58b.html",
+   "d": 1797700747
   },
   {
    "s": "Guardian",
@@ -123,21 +123,21 @@
   },
   {
    "s": "NYT",
-   "t": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "u": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "d": 1797710652
+   "t": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "u": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "d": 1797768636
   },
   {
    "s": "BBC",
-   "t": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "u": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "d": 1797700960
+   "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "d": 1797744403
   },
   {
    "s": "ANSA",
-   "t": "Natale nei borghi più belli d'Italia",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/borghi/2026/12/18/natale-nei-borghi-piu-belli-ditalia_6677d226-f65b-4c17-b09b-86b50545dce7.html",
-   "d": 1797617570
+   "t": "Giulietta e Romeo piace ai turisti, l'aeroporto cambi nome",
+   "u": "https://www.ansa.it/veneto/notizie/2026/12/19/giulietta-e-romeo-piace-ai-turisti-laeroporto-cambi-nome-_42f7b253-95cf-4b85-8717-27f8060bff5f.html",
+   "d": 1797699142
   },
   {
    "s": "Guardian",
