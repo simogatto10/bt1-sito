@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:21:55Z",
+ "updated": "2026-12-20T18:25:14Z",
  "items": [
   {
    "s": "NYT",
@@ -9,15 +9,15 @@
   },
   {
    "s": "BBC",
-   "t": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "d": 1797765262
+   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "d": 1797789428
   },
   {
    "s": "ANSA",
-   "t": "Fs, 200 miliardi di investimenti in dieci anni e ritorno al core business",
-   "u": "https://www.ansa.it/ansacom/notizie/economia/ferrovie-dello-stato/2026/12/15/fs-200-miliardi-di-investimenti-in-dieci-anni-e-ritorno-al-core-business_91dbf8b1-a4e2-45c4-b64a-89c722923761.html",
-   "d": 1797665612
+   "t": "Ballando con le stelle, trionfo di Noemi Bocchi e Giovanni Pernice. Le foto della finale",
+   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/ballando-con-le-stelle-trionfo-di-noemi-bocchi-e-giovanni-pernice_583c5631-32a3-467c-afbe-66b8e025b12f.html",
+   "d": 1797785640
   },
   {
    "s": "Guardian",
@@ -29,13 +29,13 @@
    "s": "NYT",
    "t": "10 Ways Science Is Under Siege",
    "u": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-   "d": 1797763082
+   "d": 1797784966
   },
   {
    "s": "BBC",
-   "t": "Serbia seeks international help to investigate factory explosion",
-   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797732053
+   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "d": 1797781830
   },
   {
    "s": "ANSA",
@@ -51,15 +51,15 @@
   },
   {
    "s": "NYT",
-   "t": "Congress Gives Final Approval to Landmark College Sports Bill",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-   "d": 1797749503
+   "t": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+   "d": 1797787725
   },
   {
    "s": "BBC",
-   "t": "Jordan executes three men over deadly church shooting",
-   "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "d": 1797766345
+   "t": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "d": 1797765262
   },
   {
    "s": "ANSA",
@@ -75,39 +75,15 @@
   },
   {
    "s": "NYT",
-   "t": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-   "d": 1797761108
+   "t": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+   "d": 1797760850
   },
   {
    "s": "BBC",
-   "t": "Vance calls out hecklers as he's booed at conservative conference",
-   "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "d": 1797740107
-  },
-  {
-   "s": "ANSA",
-   "t": "Sulla neve italiana più bella tra novità e risparmi online",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/mare_monti/2026/12/16/sulla-neve-italiana-piu-bella-tra-novita-e-risparmi-online_85559af3-501b-4d97-92d1-14c6ef1369e4.html",
-   "d": 1797529363
-  },
-  {
-   "s": "Guardian",
-   "t": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "d": 1797771606
-  },
-  {
-   "s": "NYT",
-   "t": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "u": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "d": 1797760838
-  },
-  {
-   "s": "BBC",
-   "t": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797772283
+   "t": "Serbia seeks international help to investigate factory explosion",
+   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "d": 1797732053
   },
   {
    "s": "ANSA",
@@ -117,27 +93,51 @@
   },
   {
    "s": "Guardian",
-   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "d": 1797705188
+   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "d": 1797775757
   },
   {
    "s": "NYT",
-   "t": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "u": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "d": 1797768636
+   "t": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+   "d": 1797787382
   },
   {
    "s": "BBC",
-   "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "d": 1797744403
+   "t": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "d": 1797772283
   },
   {
    "s": "ANSA",
    "t": "Giulietta e Romeo piace ai turisti, l'aeroporto cambi nome",
    "u": "https://www.ansa.it/veneto/notizie/2026/12/19/giulietta-e-romeo-piace-ai-turisti-laeroporto-cambi-nome-_42f7b253-95cf-4b85-8717-27f8060bff5f.html",
    "d": 1797699142
+  },
+  {
+   "s": "Guardian",
+   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "d": 1797705188
+  },
+  {
+   "s": "NYT",
+   "t": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "u": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "d": 1797760839
+  },
+  {
+   "s": "BBC",
+   "t": "Jordan executes three men over deadly church shooting",
+   "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "d": 1797766345
+  },
+  {
+   "s": "ANSA",
+   "t": "Il latte, madeleine degli italiani",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/17/il-latte-madeleine-degli-italiani_53864ae4-2399-479f-b054-310c90e1f9b2.html",
+   "d": 1797545282
   },
   {
    "s": "Guardian",
