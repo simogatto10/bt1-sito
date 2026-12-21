@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:08:18Z",
+ "updated": "2026-12-21T08:57:03Z",
  "items": [
   {
    "s": "NYT",
@@ -9,9 +9,9 @@
   },
   {
    "s": "BBC",
-   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "d": 1797789428
+   "t": "Four Seasons singer Frankie Valli has died aged 92",
+   "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "d": 1797831300
   },
   {
    "s": "ANSA",
@@ -33,15 +33,15 @@
   },
   {
    "s": "BBC",
-   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "d": 1797805155
+   "t": "European investigators to help Serbia establish cause of deadly explosion",
+   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "d": 1797830099
   },
   {
    "s": "ANSA",
    "t": "Trovati 16 nuovi coronavirus in pipistrelli conservati nei musei",
    "u": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/20/trovati-16-nuovi-coronavirus-in-pipistrelli-conservati-nei-musei_2c7bd574-7260-4411-951c-4e89ba3f4b39.html",
-   "d": 1797753452
+   "d": 1797835609
   },
   {
    "s": "Guardian",
@@ -51,15 +51,15 @@
   },
   {
    "s": "NYT",
-   "t": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-   "d": 1797772336
+   "t": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+   "u": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+   "d": 1797842738
   },
   {
    "s": "BBC",
-   "t": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-   "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "d": 1797765262
+   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "d": 1797834754
   },
   {
    "s": "ANSA",
@@ -69,9 +69,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "d": 1797808022
+   "t": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "d": 1797828676
   },
   {
    "s": "NYT",
@@ -81,15 +81,39 @@
   },
   {
    "s": "BBC",
-   "t": "Serbia seeks international help to investigate factory explosion",
-   "u": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797732053
+   "t": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "d": 1797811942
   },
   {
    "s": "ANSA",
    "t": "Capodanno con Monet, a tavola con le ricette della sua famiglia",
    "u": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/19/capodanno-con-monet-a-tavola-con-le-ricette-della-sua-famiglia_80c6ec46-499c-4aae-ab76-494644efe5e7.html",
    "d": 1797716752
+  },
+  {
+   "s": "Guardian",
+   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "d": 1797808022
+  },
+  {
+   "s": "NYT",
+   "t": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
+   "u": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
+   "d": 1797840024
+  },
+  {
+   "s": "BBC",
+   "t": "Stanford student charged with rape is back in class - many on campus want to know why",
+   "u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+   "d": 1797821327
+  },
+  {
+   "s": "ANSA",
+   "t": "Mimit, cala ancora prezzo medio, self benzina a 1,868 euro, gasolio a 2,129",
+   "u": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_a8de3be4-2b17-4209-ac49-ef94be41c48c.html",
+   "d": 1797761631
   },
   {
    "s": "Guardian",
@@ -105,45 +129,21 @@
   },
   {
    "s": "BBC",
-   "t": "Maldives says it has documents showing historic claim to Chagos Islands",
-   "u": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-   "d": 1797772283
+   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "d": 1797823239
   },
   {
    "s": "ANSA",
-   "t": "Mimit, cala ancora prezzo medio, self benzina a 1,868 euro, gasolio a 2,129",
-   "u": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_a8de3be4-2b17-4209-ac49-ef94be41c48c.html",
-   "d": 1797761631
+   "t": "Alarmphone, barcone con 60 persone a bordo in difficoltà davanti alla Libia",
+   "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/alarmphone-barcone-con-60-persone-a-bordo-in-difficolta-davanti-alla-libia_2dd4610f-ebb1-41bf-ad14-67aba977cc52.html",
+   "d": 1797842121
   },
   {
    "s": "Guardian",
    "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
    "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
    "d": 1797705188
-  },
-  {
-   "s": "NYT",
-   "t": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-   "d": 1797800909
-  },
-  {
-   "s": "BBC",
-   "t": "Jordan executes three men over deadly church shooting",
-   "u": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "d": 1797766345
-  },
-  {
-   "s": "ANSA",
-   "t": "La manovra in Aula per la fiducia, rush finale con pasticcio",
-   "u": "https://www.ansa.it/sito/notizie/politica/2026/12/20/manovra-183-milioni-in-3-anni-a-disposizione-dei-parlamentari-anche-per-micro_c83b9b90-4d46-4904-8399-15730866616c.html",
-   "d": 1797804515
-  },
-  {
-   "s": "Guardian",
-   "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-   "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-   "d": 1797678036
   }
  ]
 }
