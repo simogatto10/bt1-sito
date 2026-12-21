@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T22:25:41Z",
+ "updated": "2026-12-21T02:08:18Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Cancer Research Has Been Disrupted Under Trump",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-   "d": 1797791906
+   "t": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+   "u": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+   "d": 1797815452
   },
   {
    "s": "BBC",
@@ -27,9 +27,9 @@
   },
   {
    "s": "NYT",
-   "t": "10 Ways Science Is Under Siege",
-   "u": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-   "d": 1797784966
+   "t": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+   "u": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+   "d": 1797731818
   },
   {
    "s": "BBC",
@@ -51,9 +51,9 @@
   },
   {
    "s": "NYT",
-   "t": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-   "d": 1797797691
+   "t": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+   "d": 1797772336
   },
   {
    "s": "BBC",
@@ -69,15 +69,15 @@
   },
   {
    "s": "Guardian",
-   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "d": 1797775757
+   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "d": 1797808022
   },
   {
    "s": "NYT",
-   "t": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-   "d": 1797800909
+   "t": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+   "u": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+   "d": 1797792090
   },
   {
    "s": "BBC",
@@ -93,15 +93,15 @@
   },
   {
    "s": "Guardian",
-   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "d": 1797705188
+   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "d": 1797775757
   },
   {
    "s": "NYT",
-   "t": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-   "d": 1797787382
+   "t": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+   "d": 1797797692
   },
   {
    "s": "BBC",
@@ -117,15 +117,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-   "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-   "d": 1797678036
+   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+   "d": 1797705188
   },
   {
    "s": "NYT",
-   "t": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "u": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "d": 1797776101
+   "t": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+   "u": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+   "d": 1797800909
   },
   {
    "s": "BBC",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "d": 1797662996
+   "t": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+   "u": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+   "d": 1797678036
   }
  ]
 }
