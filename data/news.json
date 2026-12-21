@@ -1,23 +1,71 @@
 {
- "updated": "2026-12-21T08:57:03Z",
+ "updated": "2026-12-21T18:59:26Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
-   "u": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-   "d": 1797815452
+   "t": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+   "u": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+   "d": 1797869269
   },
   {
    "s": "BBC",
-   "t": "Four Seasons singer Frankie Valli has died aged 92",
-   "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "d": 1797831300
+   "t": "China vows measures against US laws to restrict AI chip exports",
+   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "d": 1797868481
   },
   {
    "s": "ANSA",
-   "t": "Ballando con le stelle, trionfo di Noemi Bocchi e Giovanni Pernice. Le foto della finale",
-   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/20/ballando-con-le-stelle-trionfo-di-noemi-bocchi-e-giovanni-pernice_583c5631-32a3-467c-afbe-66b8e025b12f.html",
-   "d": 1797785640
+   "t": "La sindaca porta i panettoni ai 140 abitanti di Celle San Vito",
+   "u": "https://www.ansa.it/puglia/notizie/2026/12/21/la-sindaca-porta-i-panettoni-ai-140-abitanti-di-celle-san-vito_06284154-4fcb-4cbf-baef-7f79ba40e416.html",
+   "d": 1797865711
+  },
+  {
+   "s": "Guardian",
+   "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "d": 1797871052
+  },
+  {
+   "s": "NYT",
+   "t": "One Way to Get a Climate Grant Back: Call It Something Else",
+   "u": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
+   "d": 1797871417
+  },
+  {
+   "s": "BBC",
+   "t": "Four Seasons singer Frankie Valli dies aged 92",
+   "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "d": 1797859568
+  },
+  {
+   "s": "ANSA",
+   "t": "E' il solstizio d’inverno, il giorno più breve dell’anno",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html",
+   "d": 1797845208
+  },
+  {
+   "s": "Guardian",
+   "t": "Storm Diane batters Spain with 20-metre waves",
+   "u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+   "d": 1797845297
+  },
+  {
+   "s": "NYT",
+   "t": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
+   "u": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
+   "d": 1797872281
+  },
+  {
+   "s": "BBC",
+   "t": "European investigators to help Serbia establish cause of deadly explosion",
+   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "d": 1797858510
+  },
+  {
+   "s": "ANSA",
+   "t": "Auto con targhe polacche, uno strumento per capire se sono assicurate",
+   "u": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/auto-con-targhe-polacche-uno-strumento-per-capire-se-sono-assicurate_2a05d842-d2f7-405b-8541-d36dab23b968.html",
+   "d": 1797856786
   },
   {
    "s": "Guardian",
@@ -27,21 +75,21 @@
   },
   {
    "s": "NYT",
-   "t": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
-   "u": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
-   "d": 1797731818
+   "t": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "u": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "d": 1797869192
   },
   {
    "s": "BBC",
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
-   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "d": 1797830099
+   "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "d": 1797846089
   },
   {
    "s": "ANSA",
-   "t": "Trovati 16 nuovi coronavirus in pipistrelli conservati nei musei",
-   "u": "https://www.ansa.it/canale_scienza/notizie/natura/2026/12/20/trovati-16-nuovi-coronavirus-in-pipistrelli-conservati-nei-musei_2c7bd574-7260-4411-951c-4e89ba3f4b39.html",
-   "d": 1797835609
+   "t": "Crioablazione, il freddo come alternativa al bisturi per i tumori al seno",
+   "u": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/crioablazione-il-freddo-come-alternativa-al-bisturi-per-i-tumori-al-seno_a603715f-f26b-41d1-907a-c3fa4a492fb2.html",
+   "d": 1797864699
   },
   {
    "s": "Guardian",
@@ -51,33 +99,9 @@
   },
   {
    "s": "NYT",
-   "t": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-   "u": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-   "d": 1797842738
-  },
-  {
-   "s": "BBC",
-   "t": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "d": 1797834754
-  },
-  {
-   "s": "ANSA",
-   "t": "Giocattoli con l'IA, gift card e auguri virtuali: a Natale occhio alla privacy",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/20/ansagiocattoli-con-lia-gift-card-e-auguri-virtuali-a-natale-occhio-alla_98904c37-ac28-477d-8b14-ccfda6e26483.html",
-   "d": 1797788175
-  },
-  {
-   "s": "Guardian",
-   "t": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "d": 1797828676
-  },
-  {
-   "s": "NYT",
-   "t": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-   "u": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-   "d": 1797792090
+   "t": "A.I. Is Slowing the Hiring of Young Workers",
+   "u": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+   "d": 1797877144
   },
   {
    "s": "BBC",
@@ -87,63 +111,39 @@
   },
   {
    "s": "ANSA",
-   "t": "Capodanno con Monet, a tavola con le ricette della sua famiglia",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/19/capodanno-con-monet-a-tavola-con-le-ricette-della-sua-famiglia_80c6ec46-499c-4aae-ab76-494644efe5e7.html",
-   "d": 1797716752
+   "t": "Grooming, 5 look maschili da sfoggiare durante le feste di Natale",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/beauty_fitness/2026/12/20/grooming-5-look-maschili-da-sfoggiare-durante-le-feste-di-natale_e02eeb2c-8408-44c6-9221-b195c0b9bb0f.html",
+   "d": 1797802947
   },
   {
    "s": "Guardian",
-   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "d": 1797808022
+   "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "d": 1797870723
   },
   {
    "s": "NYT",
-   "t": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
-   "u": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
-   "d": 1797840024
+   "t": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+   "u": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+   "d": 1797873748
   },
   {
    "s": "BBC",
-   "t": "Stanford student charged with rape is back in class - many on campus want to know why",
+   "t": "Many at Stanford want to know why a student charged with rape returned to class",
    "u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
    "d": 1797821327
   },
   {
    "s": "ANSA",
-   "t": "Mimit, cala ancora prezzo medio, self benzina a 1,868 euro, gasolio a 2,129",
-   "u": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/20/mimit-cala-ancora-prezzo-medio-self-benzina-a-1868-euro-gasolio_a8de3be4-2b17-4209-ac49-ef94be41c48c.html",
-   "d": 1797761631
+   "t": "Videogiochi, Halo arriva al cinema e Warcraft in tv",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/gaming_sport/2026/12/21/halo-arriva-al-cinema-e-warcraft-in-tv_e0a815b4-83d3-40e1-919f-3eeaaceb9285.html",
+   "d": 1797866668
   },
   {
    "s": "Guardian",
-   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "d": 1797775757
-  },
-  {
-   "s": "NYT",
-   "t": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-   "u": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-   "d": 1797797692
-  },
-  {
-   "s": "BBC",
-   "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "d": 1797823239
-  },
-  {
-   "s": "ANSA",
-   "t": "Alarmphone, barcone con 60 persone a bordo in difficoltà davanti alla Libia",
-   "u": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/alarmphone-barcone-con-60-persone-a-bordo-in-difficolta-davanti-alla-libia_2dd4610f-ebb1-41bf-ad14-67aba977cc52.html",
-   "d": 1797842121
-  },
-  {
-   "s": "Guardian",
-   "t": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "u": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "d": 1797705188
+   "t": "Escalating US threats against Cuba raise fears of surprise attack",
+   "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+   "d": 1797847231
   }
  ]
 }
