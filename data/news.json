@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-22T01:27:24Z",
+ "updated": "2026-12-22T08:56:28Z",
  "items": [
   {
    "s": "NYT",
    "t": "House Unanimously Votes to Tighten Chip Export Restrictions",
    "u": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "d": 1797895631
+   "d": 1797918149
   },
   {
    "s": "BBC",
    "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "d": 1797893544
+   "d": 1797922491
   },
   {
    "s": "ANSA",
-   "t": "Rai, Mondiali calcio e Sal Da Vinci tra le 10 voci più lette di Wikipedia in italiano",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/rai-mondiali-calcio-e-sal-da-vinci-tra-le-10-voci-piu-lette-di-wikipedia_6c33421d-239e-458d-8c4e-4013395224a9.html",
-   "d": 1797856142
+   "t": "Risparmio degli italiani: quanto patrimonio hanno le famiglie e come cambiano gli investimenti",
+   "u": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html",
+   "d": 1797919952
   },
   {
    "s": "Guardian",
-   "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "d": 1797871052
+   "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+   "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "d": 1797915656
   },
   {
    "s": "NYT",
@@ -33,9 +33,9 @@
   },
   {
    "s": "BBC",
-   "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "d": 1797878149
+   "t": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "u": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "d": 1797919217
   },
   {
    "s": "ANSA",
@@ -45,9 +45,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Storm Diane batters Spain with 20-metre waves",
-   "u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-   "d": 1797845297
+   "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "d": 1797871052
   },
   {
    "s": "NYT",
@@ -57,21 +57,21 @@
   },
   {
    "s": "BBC",
-   "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-   "d": 1797875967
+   "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "d": 1797878149
   },
   {
    "s": "ANSA",
-   "t": "E' il solstizio d’inverno, il giorno più breve dell’anno",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html",
-   "d": 1797845208
+   "t": "Willard, il triceratopo lungo 8 metri che faceva paura ai T.rex",
+   "u": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/22/willard-il-triceratopo-lungo-8-metri-che-faceva-paura-ai-t.rex-video_18c34ddc-c10e-4ac6-bdc1-24cfd01e6efe.html",
+   "d": 1797925836
   },
   {
    "s": "Guardian",
-   "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "d": 1797746459
+   "t": "Storm Diane batters Spain with 20-metre waves",
+   "u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+   "d": 1797845297
   },
   {
    "s": "NYT",
@@ -81,9 +81,9 @@
   },
   {
    "s": "BBC",
-   "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "d": 1797893075
+   "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "d": 1797875967
   },
   {
    "s": "ANSA",
@@ -93,21 +93,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "d": 1797870723
+   "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "d": 1797746459
   },
   {
    "s": "NYT",
    "t": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
    "u": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-   "d": 1797896286
+   "d": 1797896287
   },
   {
    "s": "BBC",
-   "t": "Two polar bears killed in Iceland after rare sighting in country",
-   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "d": 1797879517
+   "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "d": 1797893075
   },
   {
    "s": "ANSA",
@@ -117,9 +117,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Escalating US threats against Cuba raise fears of surprise attack",
-   "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-   "d": 1797847231
+   "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "d": 1797870723
   },
   {
    "s": "NYT",
@@ -129,9 +129,9 @@
   },
   {
    "s": "BBC",
-   "t": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "u": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "d": 1797811942
+   "t": "Two polar bears killed in Iceland after rare sighting in country",
+   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "d": 1797879517
   },
   {
    "s": "ANSA",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "d": 1797808022
+   "t": "Escalating US threats against Cuba raise fears of surprise attack",
+   "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+   "d": 1797847231
   }
  ]
 }
