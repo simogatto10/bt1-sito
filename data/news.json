@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-21T18:59:26Z",
+ "updated": "2026-12-22T01:27:24Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-   "u": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-   "d": 1797869269
+   "t": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "u": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "d": 1797895631
   },
   {
    "s": "BBC",
-   "t": "China vows measures against US laws to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "d": 1797868481
+   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "d": 1797893544
   },
   {
    "s": "ANSA",
-   "t": "La sindaca porta i panettoni ai 140 abitanti di Celle San Vito",
-   "u": "https://www.ansa.it/puglia/notizie/2026/12/21/la-sindaca-porta-i-panettoni-ai-140-abitanti-di-celle-san-vito_06284154-4fcb-4cbf-baef-7f79ba40e416.html",
-   "d": 1797865711
+   "t": "Rai, Mondiali calcio e Sal Da Vinci tra le 10 voci più lette di Wikipedia in italiano",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/21/rai-mondiali-calcio-e-sal-da-vinci-tra-le-10-voci-piu-lette-di-wikipedia_6c33421d-239e-458d-8c4e-4013395224a9.html",
+   "d": 1797856142
   },
   {
    "s": "Guardian",
@@ -27,21 +27,21 @@
   },
   {
    "s": "NYT",
-   "t": "One Way to Get a Climate Grant Back: Call It Something Else",
-   "u": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
-   "d": 1797871417
+   "t": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "u": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "d": 1797869193
   },
   {
    "s": "BBC",
-   "t": "Four Seasons singer Frankie Valli dies aged 92",
-   "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "d": 1797859568
+   "t": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "u": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "d": 1797878149
   },
   {
    "s": "ANSA",
-   "t": "E' il solstizio d’inverno, il giorno più breve dell’anno",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html",
-   "d": 1797845208
+   "t": "La sindaca porta i panettoni ai 140 abitanti di Celle San Vito",
+   "u": "https://www.ansa.it/puglia/notizie/2026/12/21/la-sindaca-porta-i-panettoni-ai-140-abitanti-di-celle-san-vito_06284154-4fcb-4cbf-baef-7f79ba40e416.html",
+   "d": 1797865711
   },
   {
    "s": "Guardian",
@@ -51,21 +51,21 @@
   },
   {
    "s": "NYT",
-   "t": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-   "u": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-   "d": 1797872281
+   "t": "A.I. Is Slowing the Hiring of Young Workers",
+   "u": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+   "d": 1797877144
   },
   {
    "s": "BBC",
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
-   "u": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "d": 1797858510
+   "t": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "d": 1797875967
   },
   {
    "s": "ANSA",
-   "t": "Auto con targhe polacche, uno strumento per capire se sono assicurate",
-   "u": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/auto-con-targhe-polacche-uno-strumento-per-capire-se-sono-assicurate_2a05d842-d2f7-405b-8541-d36dab23b968.html",
-   "d": 1797856786
+   "t": "E' il solstizio d’inverno, il giorno più breve dell’anno",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html",
+   "d": 1797845208
   },
   {
    "s": "Guardian",
@@ -75,15 +75,39 @@
   },
   {
    "s": "NYT",
-   "t": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-   "u": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-   "d": 1797869192
+   "t": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+   "u": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+   "d": 1797880322
   },
   {
    "s": "BBC",
-   "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "d": 1797846089
+   "t": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "u": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "d": 1797893075
+  },
+  {
+   "s": "ANSA",
+   "t": "Auto con targhe polacche, uno strumento per capire se sono assicurate",
+   "u": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/auto-con-targhe-polacche-uno-strumento-per-capire-se-sono-assicurate_2a05d842-d2f7-405b-8541-d36dab23b968.html",
+   "d": 1797856786
+  },
+  {
+   "s": "Guardian",
+   "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "d": 1797870723
+  },
+  {
+   "s": "NYT",
+   "t": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+   "u": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+   "d": 1797896286
+  },
+  {
+   "s": "BBC",
+   "t": "Two polar bears killed in Iceland after rare sighting in country",
+   "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "d": 1797879517
   },
   {
    "s": "ANSA",
@@ -93,15 +117,15 @@
   },
   {
    "s": "Guardian",
-   "t": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-   "u": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-   "d": 1797624386
+   "t": "Escalating US threats against Cuba raise fears of surprise attack",
+   "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+   "d": 1797847231
   },
   {
    "s": "NYT",
-   "t": "A.I. Is Slowing the Hiring of Young Workers",
-   "u": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-   "d": 1797877144
+   "t": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
+   "u": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
+   "d": 1797872281
   },
   {
    "s": "BBC",
@@ -117,33 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-   "u": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "d": 1797870723
-  },
-  {
-   "s": "NYT",
-   "t": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-   "u": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-   "d": 1797873748
-  },
-  {
-   "s": "BBC",
-   "t": "Many at Stanford want to know why a student charged with rape returned to class",
-   "u": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "d": 1797821327
-  },
-  {
-   "s": "ANSA",
-   "t": "Videogiochi, Halo arriva al cinema e Warcraft in tv",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/gaming_sport/2026/12/21/halo-arriva-al-cinema-e-warcraft-in-tv_e0a815b4-83d3-40e1-919f-3eeaaceb9285.html",
-   "d": 1797866668
-  },
-  {
-   "s": "Guardian",
-   "t": "Escalating US threats against Cuba raise fears of surprise attack",
-   "u": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-   "d": 1797847231
+   "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "d": 1797808022
   }
  ]
 }
