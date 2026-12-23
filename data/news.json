@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:23:51Z",
+ "updated": "2026-12-23T10:05:09Z",
  "items": [
   {
    "s": "NYT",
    "t": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
    "u": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-   "d": 1797992336
+   "d": 1798006604
   },
   {
    "s": "BBC",
@@ -15,15 +15,15 @@
   },
   {
    "s": "ANSA",
-   "t": "Risparmio degli italiani: quanto patrimonio hanno le famiglie e come cambiano gli investimenti",
-   "u": "https://www.ansa.it/native/ansacom/2026/12/22/risparmio-degli-italiani-quanto-patrimonio-hanno-le-famiglie-e-come-cambiano-gli_bd0cc70a-9ed3-4b51-8a2a-b99195868dd5.html",
-   "d": 1797919952
+   "t": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
+   "u": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html",
+   "d": 1798013845
   },
   {
    "s": "Guardian",
-   "t": "US homeland security orders Somali refugees to leave country or be deported",
-   "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "d": 1797987317
+   "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+   "d": 1798005625
   },
   {
    "s": "NYT",
@@ -33,9 +33,9 @@
   },
   {
    "s": "BBC",
-   "t": "SpaceX makes historic double catch of Starship rocket",
-   "u": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "d": 1797970414
+   "t": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "d": 1798006528
   },
   {
    "s": "ANSA",
@@ -45,9 +45,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-   "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "d": 1797915656
+   "t": "US homeland security orders Somali refugees to leave country or be deported",
+   "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "d": 1797987317
   },
   {
    "s": "NYT",
@@ -57,9 +57,9 @@
   },
   {
    "s": "BBC",
-   "t": "What we know about Ukraine's new ballistic missile",
-   "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "d": 1797969843
+   "t": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "d": 1798017839
   },
   {
    "s": "ANSA",
@@ -69,27 +69,51 @@
   },
   {
    "s": "Guardian",
-   "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "d": 1797871052
+   "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+   "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "d": 1797915656
   },
   {
    "s": "NYT",
-   "t": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+   "t": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
    "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "d": 1797990392
+   "d": 1798002965
   },
   {
    "s": "BBC",
-   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "d": 1797975123
+   "t": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+   "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "d": 1798013026
   },
   {
    "s": "ANSA",
    "t": "Un astrofilo italiano scopre un'esplosione stellare distante milioni di anni luce",
    "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html",
    "d": 1797922880
+  },
+  {
+   "s": "Guardian",
+   "t": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "u": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "d": 1797871052
+  },
+  {
+   "s": "NYT",
+   "t": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
+   "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html",
+   "d": 1797995762
+  },
+  {
+   "s": "BBC",
+   "t": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "u": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "d": 1797986186
+  },
+  {
+   "s": "ANSA",
+   "t": "La Palazzina di Caccia di Stupinigi anche online, arriva il percorso virtuale",
+   "u": "https://www.ansa.it/canale_viaggi/regione/piemonte/2026/12/21/la-palazzina-di-caccia-di-stupinigi-anche-online-arriva-il-percorso-virtuale_bc304fa9-5308-4736-97c5-aac37c5c3de8.html",
+   "d": 1797889253
   },
   {
    "s": "Guardian",
@@ -105,33 +129,9 @@
   },
   {
    "s": "BBC",
-   "t": "Six members of Maradona's medical team guilty of contributing to his death",
-   "u": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "d": 1797962286
-  },
-  {
-   "s": "ANSA",
-   "t": "La Palazzina di Caccia di Stupinigi anche online, arriva il percorso virtuale",
-   "u": "https://www.ansa.it/canale_viaggi/regione/piemonte/2026/12/21/la-palazzina-di-caccia-di-stupinigi-anche-online-arriva-il-percorso-virtuale_bc304fa9-5308-4736-97c5-aac37c5c3de8.html",
-   "d": 1797889253
-  },
-  {
-   "s": "Guardian",
-   "t": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-   "u": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-   "d": 1797746459
-  },
-  {
-   "s": "NYT",
-   "t": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-   "u": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "d": 1797973205
-  },
-  {
-   "s": "BBC",
-   "t": "China and EU criticise US move to restrict AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "d": 1797950308
+   "t": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "u": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "d": 1798018459
   },
   {
    "s": "ANSA",
