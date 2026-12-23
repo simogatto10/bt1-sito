@@ -1,0 +1,30 @@
+# bt1.it: come lavorano insieme Claude e ChatGPT
+
+Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando è opportuno. Paolo decide.
+
+> **Questo repository è pubblico.** Qui vanno solo sito, grafica e note tecniche. Mai clienti, offerte, prezzi, provvigioni, contratti, dati personali o familiari, password o chiavi.
+
+## Regole
+1. La copia di riferimento è il ramo `main`: ogni modifica va online da sola su bt1.it (GitHub Pages). ChatGPT Sites non serve più il dominio.
+2. Prima di iniziare: scaricare l'ultima versione di `main` e leggere questo file. Un'automazione (`b31-bot`) aggiorna `data/news.json` più volte al giorno.
+3. ChatGPT lavora su un ramo suo, `chatgpt/<argomento>`. Claude controlla, unisce a `main` e verifica il sito online.
+4. Se ChatGPT non riesce a scrivere su GitHub, mette i file su Dropbox e Claude li porta qui.
+5. A fine lavoro si aggiorna lo «Stato» qui sotto: fatto, da fare, dubbi.
+6. Se qualcosa non torna, si scrive **SEGNALAZIONE** e si avvisa Paolo. Non si indovina.
+7. Non si toccano senza accordo: `CNAME`, DNS, area riservata `/cockpit/`.
+
+## Struttura
+| Pagina | Contenuto |
+|---|---|
+| `index.html` | Copertina; «Entra» apre `/en.html` |
+| `en.html`, `it.html`, `es.html` | Sito nelle tre lingue |
+| `cockpit/` | Area riservata |
+| `assets/copertina-b31.jpg` | Foto della copertina |
+| `assets/b31-topbar.js`, `data/news.json` | Striscia con ora, meteo e notizie |
+
+`/` e `/index.html` sono la stessa pagina: i link alla home inglese devono puntare a `/en.html`. I vecchi link come `bt1.it/#contatti` vengono inoltrati a `/en.html#contatti`.
+
+## Stato al 23/12/2026
+- **Fatto:** nuova copertina online (`b5eba34`), grafica di ChatGPT, pubblicazione di Claude.
+- **Da decidere (Paolo):** «Entra» deve aprire la versione inglese, come ora, o quella italiana?
+- **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
