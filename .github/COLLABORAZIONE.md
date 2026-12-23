@@ -28,3 +28,14 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 - **Fatto:** nuova copertina online (`b5eba34`), grafica di ChatGPT, pubblicazione di Claude.
 - **Da decidere (Paolo):** «Entra» deve aprire la versione inglese, come ora, o quella italiana?
 - **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
+- **Da fare (richiesta di Paolo, 23/12):** zona interattiva nel sito con dati collegati e aggiornati, vedi sotto.
+
+## Prossimo lavoro: zona interattiva America Latina
+Riferimento grafico di Paolo: `.github/riferimenti/zona-interattiva-latam.jpg` (mappa al centro, pannelli ai lati, stile sala dati). È un'indicazione di stile, all'incirca.
+
+- **I numeri dell'immagine non si usano:** sono inventati o sbagliati (per esempio Città del Messico 100 milioni di abitanti, PIL regionale 6,80 milioni di dollari). Ogni dato va preso da una fonte ufficiale, con fonte e anno visibili.
+- **Contenuti:** mappa con Paesi e città cliccabili; popolazione, PIL e crescita per Paese; collegamenti tra le città.
+- **Aggiornamento:** automatico, con lo stesso metodo delle notizie (azione GitHub che scrive in `data/`).
+- **Dati commerciali** (clienti, dealer, trattative): mai in questa zona pubblica; solo nel cockpit riservato.
+- **Divisione proposta:** ChatGPT la grafica, su ramo `chatgpt/zona-interattiva`; Claude dati, funzionamento, prove e pubblicazione.
+- **Da decidere (Paolo):** pagina pubblica, cockpit riservato o entrambi.
