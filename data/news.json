@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23T17:20:29Z",
+ "updated": "2026-12-23T22:58:37Z",
  "items": [
   {
    "s": "NYT",
-   "t": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-   "u": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-   "d": 1798044985
+   "t": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+   "u": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+   "d": 1798065999
   },
   {
    "s": "BBC",
    "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
    "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "d": 1798033046
+   "d": 1798051395
   },
   {
    "s": "ANSA",
@@ -21,15 +21,39 @@
   },
   {
    "s": "Guardian",
+   "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "d": 1798059341
+  },
+  {
+   "s": "NYT",
+   "t": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+   "u": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+   "d": 1798038556
+  },
+  {
+   "s": "BBC",
+   "t": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "d": 1798064180
+  },
+  {
+   "s": "ANSA",
+   "t": "Le mostre di Natale, da Hayez a Banksy e Stampone",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html",
+   "d": 1798038548
+  },
+  {
+   "s": "Guardian",
    "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
    "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
    "d": 1798005625
   },
   {
    "s": "NYT",
-   "t": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-   "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "d": 1798035084
+   "t": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+   "u": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "d": 1798046567
   },
   {
    "s": "BBC",
@@ -39,9 +63,9 @@
   },
   {
    "s": "ANSA",
-   "t": "Un carosello di stelle festeggia il Natale",
-   "u": "https://www.ansa.it/canale_scienza/notizie/scienza_arte/2026/12/23/un-carosello-di-stelle-festeggia-il-natale-_baaf6ecd-586f-4ef4-8335-c18c7315896c.html",
-   "d": 1798006807
+   "t": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
+   "u": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html",
+   "d": 1798049422
   },
   {
    "s": "Guardian",
@@ -51,9 +75,9 @@
   },
   {
    "s": "NYT",
-   "t": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-   "u": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-   "d": 1798043418
+   "t": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+   "u": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "d": 1798035084
   },
   {
    "s": "BBC",
@@ -63,9 +87,9 @@
   },
   {
    "s": "ANSA",
-   "t": "Meow Cat Fest, a Milano arriva il primo evento esperienziale sul gatto",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/22/meow-cat-fest-a-milano-arriva-il-primo-evento-esperienziale-sul-gatto_a5dd51cd-24d9-49b1-a760-b3f315e3104e.html",
-   "d": 1797976719
+   "t": "Con le stelle di Natale, lo spirito natalizio in ogni angolo della casa",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/design_giardino/2026/11/19/con-le-stelle-di-natale-lo-spirito-natalizio-in-ogni-angolo-della-casa_5dbce877-82ed-4367-a9e7-a42e0c82bf42.html",
+   "d": 1798024701
   },
   {
    "s": "Guardian",
@@ -75,9 +99,9 @@
   },
   {
    "s": "NYT",
-   "t": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-   "u": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-   "d": 1798038556
+   "t": "U.S. and China Extend Trade Truce to July",
+   "u": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "d": 1798065621
   },
   {
    "s": "BBC",
@@ -99,9 +123,9 @@
   },
   {
    "s": "NYT",
-   "t": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-   "u": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-   "d": 1798043064
+   "t": "The Russo Brothers on ‘Avengers: Doomsday’",
+   "u": "https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html",
+   "d": 1798020066
   },
   {
    "s": "BBC",
@@ -111,39 +135,15 @@
   },
   {
    "s": "ANSA",
-   "t": "Da Lecco a Milano lungo il sentiero di Leonardo, 78 chilometri lungo l'Adda",
-   "u": "https://www.ansa.it/canale_viaggi/regione/lombardia/2026/12/21/da-lecco-a-milano-lungo-il-sentiero-di-leonardo-78-chilometri-lungo-ladda_461b04ea-d7f4-47da-b7c9-2f89c14e191b.html",
-   "d": 1797961487
-  },
-  {
-   "s": "Guardian",
-   "t": "Storm Diane batters Spain with 20-metre waves",
-   "u": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-   "d": 1797845297
-  },
-  {
-   "s": "NYT",
-   "t": "Here’s How the United States Is Ruling Venezuela",
-   "u": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
-   "d": 1798033972
-  },
-  {
-   "s": "BBC",
-   "t": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "u": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "d": 1798044876
-  },
-  {
-   "s": "ANSA",
    "t": "Sempre più bot online, le macchine allungano sull'uomo con il 60% del traffico web",
    "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/sempre-piu-bot-online-le-macchine-allungano-sulluomo-con-il-60-del-traffico_be935129-260e-4712-8340-c4f51a841b0f.html",
    "d": 1797967064
   },
   {
    "s": "Guardian",
-   "t": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "u": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "d": 1798040233
+   "t": "Six people arrested in Panama over deaths of two American women",
+   "u": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+   "d": 1798051247
   }
  ]
 }
