@@ -17,12 +17,15 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 | Pagina | Contenuto |
 |---|---|
 | `index.html` | Copertina; «Entra» apre `/en.html` |
-| `en.html`, `it.html`, `es.html` | Sito nelle tre lingue |
+| `en.html`, `it.html`, `es.html` | Home nelle tre lingue |
+| `it/…/`, `en/…/`, `es/…/` | Una pagina per voce di menu: Approccio, Competenze, Metodo, Mercati, Contatti |
+| `market-trend-update/` | Mappa interattiva dei mercati |
+| `assets/b31.css` | Stile comune a home e pagine |
 | `cockpit/` | Area riservata |
 | `assets/copertina-b31.jpg` | Foto della copertina |
 | `assets/b31-topbar.js`, `data/news.json` | Striscia con ora, meteo e notizie |
 
-`/` e `/index.html` sono la stessa pagina: i link alla home inglese devono puntare a `/en.html`. I vecchi link come `bt1.it/#contatti` vengono inoltrati a `/en.html#contatti`.
+`/` e `/index.html` sono la stessa pagina: i link alla home inglese devono puntare a `/en.html`. I vecchi link come `bt1.it/#contatti` vengono inoltrati alla pagina corrispondente (`/en/contact/`).
 
 ## Stato al 23/12/2026
 - **Fatto:** nuova copertina online (`b5eba34`), grafica di ChatGPT, pubblicazione di Claude.
@@ -31,8 +34,9 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 - **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
 - **Da fare (richiesta di Paolo, 23/12):** zona interattiva nel sito con dati collegati e aggiornati, vedi sotto.
 
-## Pagina /mercati/ (24/12/2026, pubblicata con l'ok di Paolo)
-- Mappa interattiva di 18 Paesi, tre lingue (`/mercati/#it`, `#en`, `#es`). I dati stanno in `mercati/edizioni/AAAA-MM.json`; le edizioni passate non si modificano e non si cancellano.
+## Market Trend Update, `/market-trend-update/` (24/12/2026, pubblicata con l'ok di Paolo)
+- Il vecchio indirizzo `/mercati/` inoltra qui.
+- Mappa interattiva di 18 Paesi, tre lingue (`/market-trend-update/#it`, `#en`, `#es`). I dati stanno in `market-trend-update/edizioni/AAAA-MM.json`; le edizioni passate non si modificano e non si cancellano.
 - Le nuove edizioni si pubblicano solo dopo l'ok di Paolo. Mai dati commerciali (clienti, dealer, trattative).
 - Accanto alle fonti ci sono sigle neutre, non i loghi ufficiali: FMI, ONU, WTO e banche ne limitano l'uso.
 
