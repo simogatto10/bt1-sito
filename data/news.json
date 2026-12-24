@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-24T03:17:32Z",
+ "updated": "2026-12-24T11:30:01Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-   "u": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-   "d": 1798071013
+   "t": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+   "u": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+   "d": 1798106453
   },
   {
    "s": "BBC",
-   "t": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "d": 1798051395
+   "t": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+   "d": 1798109616
   },
   {
    "s": "ANSA",
-   "t": "Cigni neri nella storia: le crisi che hanno sconvolto i mercati e i possibili rischi del 2027",
-   "u": "https://www.ansa.it/native/ansacom/2026/12/23/cigni-neri-nella-storia-le-crisi-che-hanno-sconvolto-i-mercati-e-i-possibili_88a63053-3e9c-4c2d-b691-fe3603ca3538.html",
-   "d": 1798013845
+   "t": "Natale con la Superluna più spettacolare dal 2018",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+   "d": 1798102931
   },
   {
    "s": "Guardian",
@@ -27,21 +27,21 @@
   },
   {
    "s": "NYT",
-   "t": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-   "u": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-   "d": 1798038556
+   "t": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+   "u": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "d": 1798106473
   },
   {
    "s": "BBC",
    "t": "US and China agree to extend trade truce by six months",
    "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "d": 1798072769
+   "d": 1798087847
   },
   {
    "s": "ANSA",
-   "t": "Le mostre di Natale, da Hayez a Banksy e Stampone",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html",
-   "d": 1798038548
+   "t": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
+   "u": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
+   "d": 1798105484
   },
   {
    "s": "Guardian",
@@ -51,9 +51,9 @@
   },
   {
    "s": "NYT",
-   "t": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-   "u": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-   "d": 1798046567
+   "t": "Inside Elon Musk’s Relationship With Jensen Huang",
+   "u": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+   "d": 1798020161
   },
   {
    "s": "BBC",
@@ -63,9 +63,9 @@
   },
   {
    "s": "ANSA",
-   "t": "Il gatto a gravità zero, storie di scienza eccentrica anche quotidiana",
-   "u": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/23/il-gatto-a-gravita-zero-storie-di-scienza-eccentrica-anche-quotidiana_d85627fa-74bf-4374-a061-604b1659d80f.html",
-   "d": 1798049422
+   "t": "Da Misty a Bird a Jersey Boys, il legame di Eastwood con la musica",
+   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/da-misty-a-bird-a-jersey-boys-il-legame-di-eastwood-con-la-musica_16a7b64e-e7b6-49dd-999c-9dbf595ff9ee.html",
+   "d": 1798051675
   },
   {
    "s": "Guardian",
@@ -75,21 +75,21 @@
   },
   {
    "s": "NYT",
-   "t": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
-   "u": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
-   "d": 1798064489
+   "t": "Singapore to Bring Criminal Charges Against Megaspeed",
+   "u": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+   "d": 1798111048
   },
   {
    "s": "BBC",
-   "t": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "t": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
    "u": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "d": 1798076772
+   "d": 1798110933
   },
   {
    "s": "ANSA",
-   "t": "Con le stelle di Natale, lo spirito natalizio in ogni angolo della casa",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/design_giardino/2026/11/19/con-le-stelle-di-natale-lo-spirito-natalizio-in-ogni-angolo-della-casa_5dbce877-82ed-4367-a9e7-a42e0c82bf42.html",
-   "d": 1798024701
+   "t": "Le feste in tv da Ultimo al nuovo Harry Potter",
+   "u": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/21/le-feste-in-tv-da-ultimo-al-nuovo-harry-potter_125b719d-bd23-4585-bb2c-f1ae9ca3bd11.html",
+   "d": 1798040475
   },
   {
    "s": "Guardian",
@@ -99,21 +99,21 @@
   },
   {
    "s": "NYT",
-   "t": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
-   "u": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
-   "d": 1798079670
+   "t": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "u": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "d": 1798106451
   },
   {
    "s": "BBC",
-   "t": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "t": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
    "u": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
    "d": 1798055703
   },
   {
    "s": "ANSA",
-   "t": "Autismo e scuola, il Crea sperimenta menù più sani e inclusivi",
-   "u": "https://www.ansa.it/responsabilmente/notizie/accessibilita/2026/12/22/autismo-e-scuola-il-crea-sperimenta-menu-piu-sani-e-inclusivi_a0e896c5-589d-4bea-94a0-745525b038f7.html",
-   "d": 1798017348
+   "t": "Le mostre di Natale, da Hayez a Banksy e Stampone",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/23/le-mostre-di-natale-da-hayez-a-banksy-e-stampone_f60f8638-11fb-4d6b-92c1-bf23f5fd8925.html",
+   "d": 1798038548
   },
   {
    "s": "Guardian",
@@ -123,21 +123,21 @@
   },
   {
    "s": "NYT",
-   "t": "U.S. and China Extend Trade Truce to July",
-   "u": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-   "d": 1798065621
+   "t": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+   "u": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+   "d": 1798106142
   },
   {
    "s": "BBC",
-   "t": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "d": 1798041739
+   "t": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "u": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "d": 1798082417
   },
   {
    "s": "ANSA",
-   "t": "Sempre più bot online, le macchine allungano sull'uomo con il 60% del traffico web",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/22/sempre-piu-bot-online-le-macchine-allungano-sulluomo-con-il-60-del-traffico_be935129-260e-4712-8340-c4f51a841b0f.html",
-   "d": 1797967064
+   "t": "Da Sting ai Take That, Fresu, Scofield, la grande estate di Musica per Roma",
+   "u": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/23/da-sting-ai-take-that-fresu-scofield-la-grande-estate-di-musica-per-roma_ca163db2-0c65-4a71-9a5d-dc985d178f8a.html",
+   "d": 1798040354
   },
   {
    "s": "Guardian",
