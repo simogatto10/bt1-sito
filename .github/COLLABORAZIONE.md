@@ -31,6 +31,11 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 - **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
 - **Da fare (richiesta di Paolo, 23/12):** zona interattiva nel sito con dati collegati e aggiornati, vedi sotto.
 
+## Pagina /mercati/ (24/12/2026, pubblicata con l'ok di Paolo)
+- Mappa interattiva di 18 Paesi, tre lingue (`/mercati/#it`, `#en`, `#es`). I dati stanno in `mercati/edizioni/AAAA-MM.json`; le edizioni passate non si modificano e non si cancellano.
+- Le nuove edizioni si pubblicano solo dopo l'ok di Paolo. Mai dati commerciali (clienti, dealer, trattative).
+- Accanto alle fonti ci sono sigle neutre, non i loghi ufficiali: FMI, ONU, WTO e banche ne limitano l'uso.
+
 ## Prossimo lavoro: zona interattiva America Latina
 Riferimento grafico di Paolo: `.github/riferimenti/zona-interattiva-latam.jpg` (mappa al centro, pannelli ai lati, stile sala dati). È un'indicazione di stile, all'incirca.
 
