@@ -26,6 +26,7 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 
 ## Stato al 23/12/2026
 - **Fatto:** nuova copertina online (`b5eba34`), grafica di ChatGPT, pubblicazione di Claude.
+- **Fatto (24/12):** su telefono la testata di `it.html`, `en.html`, `es.html` mostra sia il menu sia IT / EN / ES; testi e grafica invariati.
 - **Da decidere (Paolo):** «Entra» deve aprire la versione inglese, come ora, o quella italiana?
 - **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
 - **Da fare (richiesta di Paolo, 23/12):** zona interattiva nel sito con dati collegati e aggiornati, vedi sotto.
