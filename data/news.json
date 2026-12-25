@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-25T06:03:35Z",
+ "updated": "2026-12-25T13:50:27Z",
  "items": [
-  {
-   "s": "NYT",
-   "t": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-   "u": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-   "d": 1798174880
-  },
-  {
-   "s": "BBC",
-   "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "d": 1798178200
-  },
-  {
-   "s": "ANSA",
-   "t": "Natale con la Superluna più spettacolare dal 2018",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
-   "d": 1798102931
-  },
-  {
-   "s": "Guardian",
-   "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-   "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-   "d": 1798059341
-  },
-  {
-   "s": "NYT",
-   "t": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-   "u": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-   "d": 1798155240
-  },
-  {
-   "s": "BBC",
-   "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "d": 1798145762
-  },
-  {
-   "s": "ANSA",
-   "t": "Tennis, Sinner: 'Buon Natale a tutti, ci vediamo in campo nel 2027'",
-   "u": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/24/tennis-sinner-buon-natale-a-tutti-ci-vediamo-in-campo-nel-2027_ed9a391c-fc7a-4062-b4cc-a75ba695d1b8.html",
-   "d": 1798105484
-  },
-  {
-   "s": "Guardian",
-   "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-   "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-   "d": 1798005625
-  },
   {
    "s": "NYT",
    "t": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
@@ -57,57 +9,9 @@
   },
   {
    "s": "BBC",
-   "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "d": 1798161675
-  },
-  {
-   "s": "ANSA",
-   "t": "Da Misty a Bird a Jersey Boys, il legame di Eastwood con la musica",
-   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/23/da-misty-a-bird-a-jersey-boys-il-legame-di-eastwood-con-la-musica_16a7b64e-e7b6-49dd-999c-9dbf595ff9ee.html",
-   "d": 1798051675
-  },
-  {
-   "s": "Guardian",
-   "t": "US homeland security orders Somali refugees to leave country or be deported",
-   "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "d": 1797987317
-  },
-  {
-   "s": "NYT",
-   "t": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
-   "u": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
-   "d": 1798154273
-  },
-  {
-   "s": "BBC",
-   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "d": 1798126272
-  },
-  {
-   "s": "ANSA",
-   "t": "Le feste in tv da Ultimo al nuovo Harry Potter",
-   "u": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/21/le-feste-in-tv-da-ultimo-al-nuovo-harry-potter_125b719d-bd23-4585-bb2c-f1ae9ca3bd11.html",
-   "d": 1798040475
-  },
-  {
-   "s": "Guardian",
-   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "d": 1798125835
-  },
-  {
-   "s": "NYT",
-   "t": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-   "u": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-   "d": 1798138165
-  },
-  {
-   "s": "BBC",
-   "t": "Demand for cash jumps in Canada after cyber-attack warning",
-   "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "d": 1798139787
+   "t": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "d": 1798203828
   },
   {
    "s": "ANSA",
@@ -117,15 +21,111 @@
   },
   {
    "s": "Guardian",
+   "t": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "u": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "d": 1798059341
+  },
+  {
+   "s": "NYT",
+   "t": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+   "u": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "d": 1798192854
+  },
+  {
+   "s": "BBC",
+   "t": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "u": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "d": 1798145762
+  },
+  {
+   "s": "ANSA",
+   "t": "Roberto Vecchioni torna a teatro, dal 18 marzo in tour",
+   "u": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/roberto-vecchioni-torna-a-teatro-dal-18-marzo-in-tour_68f3cc57-b9e0-4dc2-a3bb-3b1411a3d5a0.html",
+   "d": 1798121948
+  },
+  {
+   "s": "Guardian",
+   "t": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+   "u": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+   "d": 1798005625
+  },
+  {
+   "s": "NYT",
+   "t": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+   "u": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
+   "d": 1798192817
+  },
+  {
+   "s": "BBC",
+   "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "d": 1798161675
+  },
+  {
+   "s": "ANSA",
+   "t": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
+   "u": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html",
+   "d": 1798039112
+  },
+  {
+   "s": "Guardian",
+   "t": "US homeland security orders Somali refugees to leave country or be deported",
+   "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "d": 1797987317
+  },
+  {
+   "s": "NYT",
+   "t": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
+   "u": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+   "d": 1798106496
+  },
+  {
+   "s": "BBC",
+   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "u": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "d": 1798126272
+  },
+  {
+   "s": "ANSA",
+   "t": "'FolleMente Capitolo II' di Paolo Genovese al cinema dal 25 febbraio",
+   "u": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/24/follemente-capitolo-ii-di-paolo-genovese-al-cinema-dal-25-febbraio_13b4b56b-257d-40fa-8855-7524750bcc1b.html",
+   "d": 1798129770
+  },
+  {
+   "s": "Guardian",
+   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "d": 1798125835
+  },
+  {
+   "s": "NYT",
+   "t": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+   "u": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "d": 1798192882
+  },
+  {
+   "s": "BBC",
+   "t": "Demand for cash jumps in Canada after cyber-attack warning",
+   "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "d": 1798139787
+  },
+  {
+   "s": "ANSA",
+   "t": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
+   "d": 1798109026
+  },
+  {
+   "s": "Guardian",
    "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
    "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
    "d": 1798065992
   },
   {
    "s": "NYT",
-   "t": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-   "u": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-   "d": 1798106618
+   "t": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+   "u": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+   "d": 1798174880
   },
   {
    "s": "BBC",
@@ -135,9 +135,9 @@
   },
   {
    "s": "ANSA",
-   "t": "Da Sting ai Take That, Fresu, Scofield, la grande estate di Musica per Roma",
-   "u": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/23/da-sting-ai-take-that-fresu-scofield-la-grande-estate-di-musica-per-roma_ca163db2-0c65-4a71-9a5d-dc985d178f8a.html",
-   "d": 1798040354
+   "t": "Natale con la Superluna più spettacolare dal 2018",
+   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
+   "d": 1798102931
   },
   {
    "s": "Guardian",
