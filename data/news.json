@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T23:28:16Z",
+ "updated": "2026-12-25T06:03:35Z",
  "items": [
   {
    "s": "NYT",
-   "t": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "u": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-   "d": 1798115244
+   "t": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+   "u": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+   "d": 1798174880
   },
   {
    "s": "BBC",
-   "t": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "d": 1798132475
+   "t": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "u": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "d": 1798178200
   },
   {
    "s": "ANSA",
@@ -27,9 +27,9 @@
   },
   {
    "s": "NYT",
-   "t": "Inside Elon Musk’s Relationship With Jensen Huang",
-   "u": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
-   "d": 1798020161
+   "t": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+   "u": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+   "d": 1798155240
   },
   {
    "s": "BBC",
@@ -51,15 +51,15 @@
   },
   {
    "s": "NYT",
-   "t": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
-   "u": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-   "d": 1798153178
+   "t": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+   "u": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+   "d": 1798174888
   },
   {
    "s": "BBC",
-   "t": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "u": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "d": 1798154069
+   "d": 1798161675
   },
   {
    "s": "ANSA",
@@ -93,9 +93,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-   "u": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "d": 1797915656
+   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "d": 1798125835
   },
   {
    "s": "NYT",
@@ -105,7 +105,7 @@
   },
   {
    "s": "BBC",
-   "t": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "t": "Demand for cash jumps in Canada after cyber-attack warning",
    "u": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "d": 1798139787
   },
@@ -117,15 +117,15 @@
   },
   {
    "s": "Guardian",
-   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "u": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "d": 1798125835
+   "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "d": 1798065992
   },
   {
    "s": "NYT",
-   "t": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "u": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "d": 1798153571
+   "t": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+   "u": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "d": 1798106618
   },
   {
    "s": "BBC",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "d": 1798065992
+   "t": "Six people arrested in Panama over deaths of two American women",
+   "u": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+   "d": 1798051247
   }
  ]
 }
