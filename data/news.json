@@ -1,59 +1,35 @@
 {
- "updated": "2026-12-27T08:51:29Z",
+ "updated": "2026-12-27T16:12:42Z",
  "items": [
   {
    "s": "NYT",
-   "t": "Will Serbia’s New Government Take On Russia?",
-   "u": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-   "d": 1798347682
+   "t": "Secret Report Found Air Force Was Unprepared for Iran War",
+   "u": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+   "d": 1798386800
   },
   {
    "s": "BBC",
-   "t": "Hezbollah's top military commander killed in Israeli air strike",
+   "t": "Funeral taking place for Hezbollah commander killed in Israeli strike",
    "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "d": 1798354097
+   "d": 1798376039
   },
   {
    "s": "ANSA",
-   "t": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
-   "u": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html",
-   "d": 1798317048
+   "t": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
+   "d": 1798363091
   },
   {
    "s": "Guardian",
    "t": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
    "u": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "d": 1798286422
+   "d": 1798370839
   },
   {
    "s": "NYT",
-   "t": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-   "u": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-   "d": 1798297089
-  },
-  {
-   "s": "BBC",
-   "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "d": 1798357552
-  },
-  {
-   "s": "ANSA",
-   "t": "Addio a Luciana Arrighi, regina della scenografia storica",
-   "u": "https://www.ansa.it/sito/notizie/cultura/2026/12/26/addio-a-luciana-arrighi-regina-della-scenografia-storica_4d7c565a-e202-4ffc-8217-28c9ff38244f.html",
-   "d": 1798294212
-  },
-  {
-   "s": "Guardian",
-   "t": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "d": 1798269327
-  },
-  {
-   "s": "NYT",
-   "t": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-   "u": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "d": 1798316286
+   "t": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "u": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "d": 1798377920
   },
   {
    "s": "BBC",
@@ -63,9 +39,33 @@
   },
   {
    "s": "ANSA",
-   "t": "Il capolavoro d'animazione Flow, con il suo gatto da Oscar arriva a Natale su Rai 3",
-   "u": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/24/il-capolavoro-danimazione-flow-con-il-suo-gatto-da-oscar-arriva-a-natale-su-rai_bf47f6dd-9227-482b-98a4-efed2b97056c.html",
-   "d": 1798129735
+   "t": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_b334e33c-6596-489c-ad48-3067e4ede4fb.html",
+   "d": 1798317016
+  },
+  {
+   "s": "Guardian",
+   "t": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "d": 1798269327
+  },
+  {
+   "s": "NYT",
+   "t": "10 Ways Science Is Under Siege",
+   "u": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "d": 1798341237
+  },
+  {
+   "s": "BBC",
+   "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "u": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "d": 1798362838
+  },
+  {
+   "s": "ANSA",
+   "t": "Progetto dedicato ad Andrea Pazienza, nuovo ciclo di videomapping a Bologna",
+   "u": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/27/progetto-dedicato-ad-andrea-pazienza-nuovo-ciclo-di-videomapping-a-bologna_0e79cd9e-b8eb-45b5-a5bc-20ed6bbfe6e5.html",
+   "d": 1798370060
   },
   {
    "s": "Guardian",
@@ -75,21 +75,21 @@
   },
   {
    "s": "NYT",
-   "t": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "d": 1798355841
+   "t": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "u": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "d": 1798385795
   },
   {
    "s": "BBC",
-   "t": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "d": 1798290314
+   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "u": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "d": 1798372872
   },
   {
    "s": "ANSA",
-   "t": "Shakira annulla due concerti del suo tour in Brasile",
-   "u": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/24/shakira-annulla-due-concerti-del-suo-tour-in-brasile_a2370ac9-72bf-46cf-b7f7-f272b918276f.html",
-   "d": 1798121552
+   "t": "Arte e rugby in carrozzina per abbattere le barriere, Fridas fa tappa a Zagabria",
+   "u": "https://www.ansa.it/responsabilmente/notizie/oltre_il_traguardo/2026/12/26/arte-e-rugby-in-carrozzina-per-abbattere-le-barriere-fridas-fa-tappa-a-zagabria_62ee63b5-f6ec-40ff-a503-fdfb1422fc23.html",
+   "d": 1798312974
   },
   {
    "s": "Guardian",
@@ -99,21 +99,21 @@
   },
   {
    "s": "NYT",
-   "t": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-   "u": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-   "d": 1798290289
+   "t": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+   "u": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "d": 1798355841
   },
   {
    "s": "BBC",
-   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "u": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "d": 1798303688
+   "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "u": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "d": 1798378478
   },
   {
    "s": "ANSA",
-   "t": "Otto appuntamenti a Greccio, dove nacque il primo presepe del mondo",
-   "u": "https://www.ansa.it/canale_viaggi/regione/umbria/2026/12/23/otto-appuntamenti-a-greccio-dove-nacque-il-primo-presepe-del-mondo_090104e0-5dd2-4e76-923d-23c79ddd7e24.html",
-   "d": 1798312125
+   "t": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg",
+   "u": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
+   "d": 1798312030
   },
   {
    "s": "Guardian",
@@ -123,21 +123,21 @@
   },
   {
    "s": "NYT",
-   "t": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
-   "u": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
-   "d": 1798315582
+   "t": "How Ukraine Is Fighting Russia Around the World",
+   "u": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "d": 1798365660
   },
   {
    "s": "BBC",
-   "t": "Beirut suspends all flights as protests block roads after Christmas pause",
-   "u": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "d": 1798326193
+   "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "u": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "d": 1798387248
   },
   {
    "s": "ANSA",
-   "t": "Natale con la Superluna più spettacolare dal 2018",
-   "u": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html",
-   "d": 1798102931
+   "t": "'Lo sguardo racconta', studenti e detenuti si esprimono nel cortometraggio",
+   "u": "https://www.ansa.it/canale_legalita_scuola/notizie/tavoli_legalita/regione/abruzzo/2026/12/22/lo-sguardo-racconta-studenti-e-detenuti-si-esprimono-nel-cortometraggio_c971c523-b108-4394-aa2e-24ddc1398b2d.html",
+   "d": 1798313841
   },
   {
    "s": "Guardian",
