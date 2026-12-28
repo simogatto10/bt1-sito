@@ -65,7 +65,7 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 .about p.dir{margin-top:30px}.about p.dir a{color:var(--ac);text-decoration:none;border-bottom:1px solid var(--ln);padding:6px 0}.about p.dir a:hover{border-color:var(--ac)}
 
 /* pagina Approccio (28/12/2026): tre passi in salita, poi tre domande con il loro obiettivo */
-.ap .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 64px;margin-top:40px}.ap .in p{margin:0;color:#2c3a46}.ap .in .ld{font:400 clamp(21px,2vw,26px)/1.4 Georgia,serif;color:var(--ink)}
+.ap .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:first baseline;row-gap:24px;margin-top:44px}.ap .in p+p{grid-column:2/4;padding-left:28px}.ap .in p{margin:0;color:#2c3a46}.ap .in .ld{font:400 clamp(19px,1.65vw,22px)/1.4 Georgia,serif;color:var(--ink);padding-right:28px;text-wrap:balance}
 .ap .st{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .ap .st li{position:relative;border-top:2px solid var(--ac);padding:20px 36px 0 0}.ap .st li:nth-child(1){margin-top:96px}.ap .st li:nth-child(2){margin-top:48px}
 .ap .st li+li{padding-left:28px}.ap .st li+li:before{content:"";position:absolute;left:0;top:-2px;height:50px;border-left:2px solid var(--ac)}
@@ -74,4 +74,4 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 .tq small{display:block;font-size:14px;font-weight:600;color:#e7a3b8}.tq h3{font:400 clamp(24px,2.4vw,31px)/1.25 Georgia,serif;margin:10px 0 12px;text-wrap:balance}.tq .r p{margin:0;color:#c3cdd6;font-size:16px;max-width:36em}
 .tq .ob{border-left:2px solid #e0b45c;padding-left:24px}.tq .ob small{color:#e0b45c}.tq h4{font-size:20px;line-height:1.3;margin:12px 0 10px}
 .tq .end{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 64px;padding-top:40px;border-top:1px solid rgba(255,255,255,.2)}.tq .fn{margin:0;font:400 clamp(25px,2.6vw,34px)/1.3 Georgia,serif;max-width:17em;text-wrap:balance}.tq .end div p{margin:0 0 20px;color:#c3cdd6;font-size:16px}.tq .end a{color:#fff;text-decoration:none;border-bottom:1px solid #e0b45c;padding:6px 0}.tq .end a:hover{color:#e0b45c}@media(max-width:760px){.tq .end{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.ap .in,.tq .r{grid-template-columns:minmax(0,1fr)}.ap .st{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:44px}.ap .st li:nth-child(n){margin-top:0;padding:16px 0 0}.ap .st li+li:before{display:none}}
+@media(max-width:760px){.ap .in,.tq .r{grid-template-columns:minmax(0,1fr)}.ap .in p+p{grid-column:auto;padding-left:0}.ap .in .ld{padding-right:0}.ap .st{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:44px}.ap .st li:nth-child(n){margin-top:0;padding:16px 0 0}.ap .st li+li:before{display:none}}
