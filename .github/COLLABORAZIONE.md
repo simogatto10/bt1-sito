@@ -30,7 +30,6 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 ## Stato al 23/12/2026
 - **Fatto:** nuova copertina online (`b5eba34`), grafica di ChatGPT, pubblicazione di Claude.
 - **Fatto (24/12):** su telefono la testata di `it.html`, `en.html`, `es.html` mostra sia il menu sia IT / EN / ES; testi e grafica invariati.
-- **Da decidere (Paolo):** «Entra» deve aprire la versione inglese, come ora, o quella italiana?
 - **Da risolvere:** l'integrazione GitHub di ChatGPT legge ma non riesce a scrivere (riferito da ChatGPT il 23/12).
 - **Da fare (richiesta di Paolo, 23/12):** zona interattiva nel sito con dati collegati e aggiornati, vedi sotto.
 
@@ -39,6 +38,10 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 - Mappa interattiva di 18 Paesi, tre lingue (`/market-trend-update/#it`, `#en`, `#es`). I dati stanno in `market-trend-update/edizioni/AAAA-MM.json`; le edizioni passate non si modificano e non si cancellano.
 - Le nuove edizioni si pubblicano solo dopo l'ok di Paolo. Mai dati commerciali (clienti, dealer, trattative).
 - Accanto alle fonti ci sono sigle neutre, non i loghi ufficiali: FMI, ONU, WTO e banche ne limitano l'uso.
+
+- **28/12/2026, con l'ok di Paolo:** nelle tre home la mappa è già aperta, sotto l'apertura. La home usa `assets/mtu-embed.js`, generato da `scripts/build_mtu_embed.py`: se cambia `market-trend-update/index.html`, rilanciare lo script e aumentare `?v=` nelle home. I dati mensili si aggiornano da soli.
+- «Fonti e metodo» resta sempre visibile; l'elenco delle fonti è chiuso solo su telefono.
+- «Entra» apre la home inglese (confermato da Paolo il 28/12).
 
 ## Prossimo lavoro: zona interattiva America Latina
 Riferimento grafico di Paolo: `.github/riferimenti/zona-interattiva-latam.jpg` (mappa al centro, pannelli ai lati, stile sala dati). È un'indicazione di stile, all'incirca.

@@ -53,3 +53,8 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 .mtu{background:var(--ink);color:#fff;padding:clamp(48px,6vw,80px) 0}.mtu .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 64px;align-items:end}.mtu h2 em{color:#e7a3b8}.mtu .kick{color:#e7a3b8;text-transform:none;letter-spacing:.02em;font-size:16px}.mtu p{color:#c3cdd6;margin:0 0 24px}.mtu .btn:hover{background:#fff;color:var(--ink)}
 .nxt{border-top:1px solid var(--ln);padding:32px 0}.nxt a{font-family:Georgia,serif;font-size:24px;text-decoration:none}.nxt span{color:var(--mu);margin-right:12px}
 @media(max-width:760px){.tz,.mtu .wrap{grid-template-columns:minmax(0,1fr)}}
+/* mappa aperta nella home */
+.mtu.open{padding-bottom:clamp(28px,3vw,40px)}#mtu-live{background:var(--bg)}
+/* nome piu discreto nella home */
+.about .nome{font-size:27px;line-height:1.25;letter-spacing:0}.about .nome~.role{font-size:12px;margin:6px 0 0}.about .nome~blockquote{font-size:19px;font-style:italic;line-height:1.5;color:var(--mu);margin-top:22px;padding-top:22px;border-top:1px solid var(--ln);max-width:320px}
+.about>div:last-child>p:first-child{margin-top:4px}
