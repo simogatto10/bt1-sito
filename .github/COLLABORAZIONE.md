@@ -46,6 +46,7 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 ## Pagina Mercati (28/12/2026, pubblicata con l'ok di Paolo)
 - `it/mercati/`, `en/markets/`, `es/mercados/`: un Paese alla volta. Testi e fonti per Paese in `assets/mercati.js`, stile in `assets/mercati.css`; i numeri arrivano da soli dall'ultima edizione del Market Trend Update.
 - Regola di Paolo: massima attenzione a correttezza, veridicità e attualità. Ogni affermazione ha la sua fonte; le norme sono riassunte a dicembre 2026 e vanno ricontrollate.
+- La mappa del singolo Paese è `assets/mtu-embed.js` con `data-solo="PER"`: stessi dati e stesse schede della mappa generale.
 - Se cambiano `mercati.js` o `mercati.css`, aumentare `?v=` nelle tre pagine.
 
 ## Prossimo lavoro: zona interattiva America Latina
