@@ -61,3 +61,5 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 /* voce di menu "Overview mercati": porta alla home con la mappa */
 .hd nav a.ov{color:#8a6210;font-weight:600;white-space:nowrap}.hd nav a.ov:hover,.hd nav a.ov[aria-current]{color:#8a6210;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
 @media(min-width:981px) and (max-width:1160px){.hd{gap:14px}.hd nav{gap:14px}.hd nav a{font-size:14px;white-space:nowrap}.hd .logo img{height:42px}.res{padding:9px 13px;font-size:13px}}
+
+.about p.dir{margin-top:30px}.about p.dir a{color:var(--ac);text-decoration:none;border-bottom:1px solid var(--ln);padding:6px 0}.about p.dir a:hover{border-color:var(--ac)}

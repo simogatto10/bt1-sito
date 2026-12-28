@@ -18,7 +18,7 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 |---|---|
 | `index.html` | Copertina; «Entra» apre `/en.html` |
 | `en.html`, `it.html`, `es.html` | Home nelle tre lingue |
-| `it/…/`, `en/…/`, `es/…/` | Una pagina per voce di menu: Approccio, Competenze, Metodo, Mercati, Contatti |
+| `it/…/`, `en/…/`, `es/…/` | Una pagina per voce di menu: Approccio, Competenze, Metodo, Paesi (indirizzo /mercati/), Contatti |
 | `market-trend-update/` | Mappa interattiva dei mercati |
 | `assets/b31.css` | Stile comune a home e pagine |
 | `cockpit/` | Area riservata |
