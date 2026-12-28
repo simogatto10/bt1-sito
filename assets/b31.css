@@ -63,3 +63,15 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 @media(min-width:981px) and (max-width:1160px){.hd{gap:14px}.hd nav{gap:14px}.hd nav a{font-size:14px;white-space:nowrap}.hd .logo img{height:42px}.res{padding:9px 13px;font-size:13px}}
 
 .about p.dir{margin-top:30px}.about p.dir a{color:var(--ac);text-decoration:none;border-bottom:1px solid var(--ln);padding:6px 0}.about p.dir a:hover{border-color:var(--ac)}
+
+/* pagina Approccio (28/12/2026): tre passi in salita, poi tre domande con il loro obiettivo */
+.ap .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 64px;margin-top:40px}.ap .in p{margin:0;color:#2c3a46}.ap .in .ld{font:400 clamp(21px,2vw,26px)/1.4 Georgia,serif;color:var(--ink)}
+.ap .st{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ap .st li{position:relative;border-top:2px solid var(--ac);padding:20px 36px 0 0}.ap .st li:nth-child(1){margin-top:96px}.ap .st li:nth-child(2){margin-top:48px}
+.ap .st li+li{padding-left:28px}.ap .st li+li:before{content:"";position:absolute;left:0;top:-2px;height:50px;border-left:2px solid var(--ac)}
+.ap .st .num{margin-bottom:8px}.ap .st h2{font-size:clamp(28px,2.8vw,36px);margin:0 0 10px}.ap .st p{margin:0;color:var(--mu);font-size:16px;max-width:19em}
+.tq .sh{margin-bottom:40px}@media(min-width:981px){.tq .sh{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px}.tq h2{font-size:clamp(32px,3.7vw,48px)}}.tq .r{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 64px;padding:36px 0;border-top:1px solid rgba(255,255,255,.2)}
+.tq small{display:block;font-size:14px;font-weight:600;color:#e7a3b8}.tq h3{font:400 clamp(24px,2.4vw,31px)/1.25 Georgia,serif;margin:10px 0 12px;text-wrap:balance}.tq .r p{margin:0;color:#c3cdd6;font-size:16px;max-width:36em}
+.tq .ob{border-left:2px solid #e0b45c;padding-left:24px}.tq .ob small{color:#e0b45c}.tq h4{font-size:20px;line-height:1.3;margin:12px 0 10px}
+.tq .fn{margin:0;padding-top:32px;border-top:1px solid rgba(255,255,255,.2);font:400 clamp(19px,1.7vw,22px)/1.5 Georgia,serif}
+@media(max-width:760px){.ap .in,.tq .r{grid-template-columns:minmax(0,1fr)}.ap .st{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:44px}.ap .st li:nth-child(n){margin-top:0;padding:16px 0 0}.ap .st li+li:before{display:none}}
