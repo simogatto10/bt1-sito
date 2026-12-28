@@ -43,6 +43,8 @@ Regola di Paolo, 23/12/2026: tutto ciò che serve si condivide su GitHub, quando
 - «Fonti e metodo» resta sempre visibile; l'elenco delle fonti è chiuso solo su telefono.
 - «Entra» apre la home inglese (confermato da Paolo il 28/12).
 
+- Prima voce del menu, in color oro: «Overview mercati» (`class="ov"`), porta alla home della lingua, che resta la pagina di arrivo dopo «Entra» (Paolo, 28/12).
+
 ## Pagina Mercati (28/12/2026, pubblicata con l'ok di Paolo)
 - `it/mercati/`, `en/markets/`, `es/mercados/`: un Paese alla volta. Testi e fonti per Paese in `assets/mercati.js`, stile in `assets/mercati.css`; i numeri arrivano da soli dall'ultima edizione del Market Trend Update.
 - Regola di Paolo: massima attenzione a correttezza, veridicità e attualità. Ogni affermazione ha la sua fonte; le norme sono riassunte a dicembre 2026 e vanno ricontrollate.

@@ -58,3 +58,6 @@ footer .cred{flex-basis:100%;margin:6px 0 0;padding-top:14px;border-top:1px soli
 /* nome piu discreto nella home */
 .about .nome{font-size:27px;line-height:1.25;letter-spacing:0}.about .nome~.role{font-size:12px;margin:6px 0 0}.about .nome~blockquote{font-size:19px;font-style:italic;line-height:1.5;color:var(--mu);margin-top:22px;padding-top:22px;border-top:1px solid var(--ln);max-width:320px}
 .about>div:last-child>p:first-child{margin-top:4px}
+/* voce di menu "Overview mercati": porta alla home con la mappa */
+.hd nav a.ov{color:#8a6210;font-weight:600;white-space:nowrap}.hd nav a.ov:hover,.hd nav a.ov[aria-current]{color:#8a6210;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+@media(min-width:981px) and (max-width:1160px){.hd{gap:14px}.hd nav{gap:14px}.hd nav a{font-size:14px;white-space:nowrap}.hd .logo img{height:42px}.res{padding:9px 13px;font-size:13px}}
