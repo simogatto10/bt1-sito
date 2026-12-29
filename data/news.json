@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29T02:25:12Z",
+ "updated": "2026-12-29T11:00:29Z",
  "items": [
   {
    "s": "NYT",
-   "t": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-   "u": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
-   "d": 1798503350
+   "t": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+   "u": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "d": 1798535915
   },
   {
    "s": "BBC",
-   "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-   "d": 1798502550
+   "t": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "u": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "d": 1798508470
   },
   {
    "s": "ANSA",
@@ -27,15 +27,15 @@
   },
   {
    "s": "NYT",
-   "t": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-   "u": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-   "d": 1798500153
+   "t": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+   "u": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+   "d": 1798513262
   },
   {
    "s": "BBC",
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "d": 1798446563
+   "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "u": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "d": 1798502550
   },
   {
    "s": "ANSA",
@@ -51,15 +51,15 @@
   },
   {
    "s": "NYT",
-   "t": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-   "u": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-   "d": 1798498207
+   "t": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+   "u": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+   "d": 1798503350
   },
   {
    "s": "BBC",
-   "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "d": 1798429078
+   "t": "Putin admits Russian cruise missile entered Finnish airspace",
+   "u": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "d": 1798488197
   },
   {
    "s": "ANSA",
@@ -75,21 +75,21 @@
   },
   {
    "s": "NYT",
-   "t": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-   "u": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-   "d": 1798508438
+   "t": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+   "u": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+   "d": 1798500153
   },
   {
    "s": "BBC",
-   "t": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-   "d": 1798412752
+   "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "u": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "d": 1798535584
   },
   {
    "s": "ANSA",
-   "t": "Il cervello sa adattarsi all'istante a un dito robotico extra",
-   "u": "https://www.ansa.it/canale_scienza/notizie/nel_cuore_dell_innovazione/2026/12/27/il-cervello-sa-adattarsi-allistante-a-un-dito-robotico-extra_d6deaf2d-1688-4781-b2e7-0b524294ebf7.html",
-   "d": 1798443937
+   "t": "Capodanno, paura dei botti, come proteggere gli animali domestici",
+   "u": "https://www.ansa.it/canale_lifestyle/notizie/pets/2026/12/28/capodanno-paura-dei-botti-come-proteggere-gli-animali-domestici_ee1a897f-f951-46a1-bff9-d413da3c77c6.html",
+   "d": 1798481380
   },
   {
    "s": "Guardian",
@@ -99,15 +99,39 @@
   },
   {
    "s": "NYT",
+   "t": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+   "u": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+   "d": 1798498208
+  },
+  {
+   "s": "BBC",
+   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "u": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "d": 1798521102
+  },
+  {
+   "s": "ANSA",
+   "t": "Il cervello sa adattarsi all'istante a un dito robotico extra",
+   "u": "https://www.ansa.it/canale_scienza/notizie/nel_cuore_dell_innovazione/2026/12/27/il-cervello-sa-adattarsi-allistante-a-un-dito-robotico-extra_d6deaf2d-1688-4781-b2e7-0b524294ebf7.html",
+   "d": 1798443937
+  },
+  {
+   "s": "Guardian",
+   "t": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+   "u": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+   "d": 1798538448
+  },
+  {
+   "s": "NYT",
    "t": "California Storms Bring Heavy Rain, Snow and Winds This Week",
    "u": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
    "d": 1798500329
   },
   {
    "s": "BBC",
-   "t": "Serbia's student-led movement declares victory in presidential election",
-   "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "d": 1798427433
+   "t": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "u": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "d": 1798484414
   },
   {
    "s": "ANSA",
@@ -117,33 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "u": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-   "d": 1798269327
-  },
-  {
-   "s": "NYT",
-   "t": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "u": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "d": 1798496101
-  },
-  {
-   "s": "BBC",
-   "t": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "d": 1798420422
-  },
-  {
-   "s": "ANSA",
-   "t": "Oms: 'Dall'epatite alla malaria, molti Paesi hanno eliminato le malattie'",
-   "u": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/27/ansa-oms-da-epatite-a-malaria-molti-paesi-hanno-eliminato-malattie_0d92c841-cbea-4e47-b470-d1bdb3eeb607.html",
-   "d": 1798383699
-  },
-  {
-   "s": "Guardian",
-   "t": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-   "u": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "d": 1798504954
+   "t": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+   "u": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "d": 1798535145
   }
  ]
 }
