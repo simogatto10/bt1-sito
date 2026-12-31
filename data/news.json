@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-31T10:58:46Z",
+ "updated": "2026-12-31T18:47:54Z",
  "items": [
   {
    "s": "NYT",
    "t": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-   "u": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-   "d": 1798697714
+   "u": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+   "d": 1798714914
   },
   {
    "s": "BBC",
-   "t": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "d": 1798714615
+   "d": 1798739620
   },
   {
    "s": "ANSA",
@@ -33,15 +33,15 @@
   },
   {
    "s": "BBC",
-   "t": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "d": 1798699782
+   "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "u": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "d": 1798720397
   },
   {
    "s": "ANSA",
-   "t": "Le mostre di Capodanno, da Miró all'Arte Povera",
-   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/30/le-mostre-di-capodanno-da-miro-allarte-povera_48564e38-e8df-4458-be11-fc604ec2e20d.html",
-   "d": 1798646691
+   "t": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
+   "u": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
+   "d": 1798701017
   },
   {
    "s": "Guardian",
@@ -51,39 +51,63 @@
   },
   {
    "s": "NYT",
-   "t": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
-   "u": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-   "d": 1798712606
+   "t": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+   "u": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+   "d": 1798729712
   },
   {
    "s": "BBC",
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "d": 1798701623
+   "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "d": 1798728956
   },
   {
    "s": "ANSA",
-   "t": "Mondiali di calcio, guerre e Sanremo, i bluff delle profezie 2026",
-   "u": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/31/mondiali-di-calcio-guerre-e-sanremo-i-bluff-delle-profezie-2026_3d748e89-fb95-4070-8e08-aa37cb4fb315.html",
-   "d": 1798699116
+   "t": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
+   "u": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
+   "d": 1798566112
   },
   {
    "s": "Guardian",
-   "t": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-   "u": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-   "d": 1798462820
+   "t": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+   "u": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+   "d": 1798741478
   },
   {
    "s": "NYT",
-   "t": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-   "u": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-   "d": 1798664321
+   "t": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+   "u": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+   "d": 1798742472
   },
   {
    "s": "BBC",
    "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
    "u": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
    "d": 1798706133
+  },
+  {
+   "s": "ANSA",
+   "t": "Le mostre di Capodanno, da Miró all'Arte Povera",
+   "u": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/30/le-mostre-di-capodanno-da-miro-allarte-povera_48564e38-e8df-4458-be11-fc604ec2e20d.html",
+   "d": 1798646691
+  },
+  {
+   "s": "Guardian",
+   "t": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+   "u": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+   "d": 1798714849
+  },
+  {
+   "s": "NYT",
+   "t": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+   "u": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+   "d": 1798711281
+  },
+  {
+   "s": "BBC",
+   "t": "Trump signs legislation to ban Chinese cars from US market",
+   "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "d": 1798701623
   },
   {
    "s": "ANSA",
@@ -99,15 +123,15 @@
   },
   {
    "s": "NYT",
-   "t": "Cuban Officials Say They Are Digging In for a Fight",
-   "u": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
-   "d": 1798693279
+   "t": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+   "u": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "d": 1798671659
   },
   {
    "s": "BBC",
-   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "u": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "d": 1798711904
+   "t": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "u": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+   "d": 1798736953
   },
   {
    "s": "ANSA",
@@ -120,30 +144,6 @@
    "t": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
    "u": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
    "d": 1798669675
-  },
-  {
-   "s": "NYT",
-   "t": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-   "u": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-   "d": 1798693271
-  },
-  {
-   "s": "BBC",
-   "t": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "d": 1798681959
-  },
-  {
-   "s": "ANSA",
-   "t": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
-   "u": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
-   "d": 1798648751
-  },
-  {
-   "s": "Guardian",
-   "t": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-   "u": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-   "d": 1798660713
   }
  ]
 }
