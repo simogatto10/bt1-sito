@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T23:40:24Z",
+ "updated": "2027-01-02T06:22:00Z",
  "items": [
   {
    "s": "NYT",
-   "t": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
-   "u": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "d": 1798845137
+   "t": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "u": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "d": 1798857549
   },
   {
    "s": "BBC",
@@ -27,9 +27,9 @@
   },
   {
    "s": "NYT",
-   "t": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
-   "u": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
-   "d": 1798841080
+   "t": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "u": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "d": 1798866213
   },
   {
    "s": "BBC",
@@ -51,9 +51,9 @@
   },
   {
    "s": "NYT",
-   "t": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-   "u": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
-   "d": 1798840226
+   "t": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "u": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "d": 1798861039
   },
   {
    "s": "BBC",
@@ -75,9 +75,9 @@
   },
   {
    "s": "NYT",
-   "t": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-   "u": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-   "d": 1798827532
+   "t": "The Los Angeles Flood Control System Confronts a Deluge",
+   "u": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "d": 1798861505
   },
   {
    "s": "BBC",
@@ -93,15 +93,15 @@
   },
   {
    "s": "Guardian",
-   "t": "London offers ‘message of togetherness’ as world welcomes in new year",
-   "u": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-   "d": 1798815541
+   "t": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "u": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "d": 1798856680
   },
   {
    "s": "NYT",
-   "t": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-   "u": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-   "d": 1798838906
+   "t": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "u": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "d": 1798858603
   },
   {
    "s": "BBC",
@@ -117,21 +117,21 @@
   },
   {
    "s": "Guardian",
-   "t": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-   "u": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-   "d": 1798809866
+   "t": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "u": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "d": 1798815541
   },
   {
    "s": "NYT",
-   "t": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
-   "u": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-   "d": 1798827309
+   "t": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "u": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "d": 1798859606
   },
   {
    "s": "BBC",
-   "t": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "t": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "u": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "d": 1798844793
+   "d": 1798846966
   },
   {
    "s": "ANSA",
@@ -141,9 +141,9 @@
   },
   {
    "s": "Guardian",
-   "t": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "u": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-   "d": 1798765347
+   "t": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "u": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "d": 1798809866
   }
  ]
 }
